@@ -73,6 +73,8 @@ export function ServiceDetailContent({ kind }: ServiceDetailContentProps) {
   const detail = service.detail;
   const showcaseItems = isGas ? copy.gasShowcases : copy.websiteShowcases;
   const gasBenefits = isGas ? copy.gasBenefits : [];
+  const gasProblems = isGas ? copy.gasProblems : null;
+  const gasAudience = isGas ? copy.gasAudience : null;
 
   const labels =
     language === "id"
@@ -145,7 +147,82 @@ export function ServiceDetailContent({ kind }: ServiceDetailContentProps) {
         </div>
       </section>
 
-      {/* ── Showcase Grid ── */}
+      {/* Problem Section */}
+      {isGas && gasProblems ? (
+        <section className="relative overflow-hidden px-5 py-12 sm:px-8 sm:py-14 lg:px-10 lg:py-20">
+          <PageDecor align="right" tone="services" />
+          <div className="relative mx-auto max-w-7xl">
+            <div className="max-w-3xl">
+              <p className="text-sm font-semibold uppercase tracking-widest text-accent">
+                {gasProblems.eyebrow}
+              </p>
+              <h2 className="mt-3 text-4xl font-semibold leading-tight sm:text-5xl">
+                {gasProblems.title}
+              </h2>
+              <p className="mt-5 max-w-2xl text-sm leading-7 text-muted">
+                {gasProblems.description}
+              </p>
+            </div>
+
+            <div className="mt-10 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4">
+              {gasProblems.items.map((problem, index) => (
+                <article
+                  className="flex min-h-44 flex-col rounded-lg border border-border bg-card p-5 transition duration-300 hover:-translate-y-1 hover:border-accent hover-shadow-card sm:p-6"
+                  key={problem.title}
+                >
+                  <span className="text-sm font-semibold text-accent">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <h3 className="mt-5 text-xl font-semibold leading-tight">
+                    {problem.title}
+                  </h3>
+                  <p className="mt-4 text-sm leading-7 text-muted">
+                    {problem.description}
+                  </p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
+
+      {isGas && gasAudience ? (
+        <section className="relative overflow-hidden px-5 py-12 sm:px-8 sm:py-14 lg:px-10 lg:py-20">
+          <PageDecor tone="process" />
+          <div className="relative mx-auto grid max-w-7xl gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
+            <div>
+              <p className="text-sm font-semibold uppercase tracking-widest text-accent">
+                {gasAudience.eyebrow}
+              </p>
+              <h2 className="mt-3 text-4xl font-semibold leading-tight sm:text-5xl">
+                {gasAudience.title}
+              </h2>
+              <p className="mt-5 max-w-2xl text-sm leading-7 text-muted">
+                {gasAudience.description}
+              </p>
+              <p className="mt-6 rounded-lg border border-accent/25 bg-accent/10 p-5 text-sm font-semibold leading-7 text-surface-foreground">
+                {gasAudience.note}
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+              {gasAudience.items.map((item) => (
+                <article
+                  className="rounded-lg border border-border bg-card p-5 transition duration-300 hover:-translate-y-1 hover:border-accent hover-shadow-card"
+                  key={item.title}
+                >
+                  <h3 className="text-lg font-semibold leading-tight">{item.title}</h3>
+                  <p className="mt-3 text-sm leading-7 text-muted">
+                    {item.description}
+                  </p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
+
+      {/* GAS Benefits */}
       {isGas ? (
         <section className="relative overflow-hidden px-5 py-12 sm:px-8 sm:py-14 lg:px-10 lg:py-24">
           <PageDecor align="right" tone="services" />

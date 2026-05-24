@@ -3,7 +3,7 @@ import { ServiceDetailContent } from "../../components/service-detail-content";
 export const metadata = {
   title: "GAS Web Business Application - Digitra",
   description:
-    "Detail layanan GAS Web Business Application Digitra untuk dashboard, workflow, approval, reporting, dan automation berbasis Google Apps Script.",
+    "GAS Web Business Application Digitra untuk sistem operasional custom, tracking, approval, dashboard, reporting, workflow automation, dan proses manual maupun digital.",
   alternates: {
     canonical: "/services/gas",
   },

@@ -262,16 +262,16 @@ export const siteCopy = {
         chips: ["Web", "Automation", "Design"],
       },
       gas: {
-        eyebrow: "01 / GAS",
-        title: "GAS Web Business Application",
+        eyebrow: "01 / Aplikasi Web GAS",
+        title: "Bangun Sistem Operasional Bisnis yang Rapi, Otomatis, dan Jauh Lebih Terjangkau",
         description:
-          "Digitra mengembangkan sistem bisnis Google Apps Script (GAS) yang disesuaikan untuk menyederhanakan operasional sehari-hari, mengotomatiskan alur kerja yang berulang, dan mengintegrasikan data bisnis Anda ke dalam satu dasbor yang efisien, semuanya dirancang untuk menghemat waktu dan mengurangi pekerjaan manual.",
+          "Digitra membantu bisnis membangun web app internal berbasis Google Apps Script untuk mengelola tracking data, approval, laporan, otomasi workflow, dan operasional harian - cocok untuk bisnis yang masih manual maupun yang sudah mulai digital.",
         learnMore: "Pelajari lebih Lanjut",
         detail: {
           eyebrow: "Detail GAS Automation",
-          title: "Kerangka sistem operasional yang bisa disesuaikan.",
+          title: "Sistem operasional custom tanpa biaya software enterprise.",
           description:
-            "Bagian ini disiapkan untuk menjelaskan modul, alur data, dan contoh tampilan sistem GAS. Nanti bisa ditambahkan screenshot dashboard, form approval, atau sample report.",
+            "GAS Web App cocok untuk merapikan proses manual maupun digital: mulai dari tracking, approval, dashboard, reporting, workflow automation, CRM sederhana, inventory, order tracking, sampai document automation.",
           imageLabel: "Placeholder gambar dashboard GAS",
           groups: [
             {
@@ -380,6 +380,64 @@ export const siteCopy = {
         button: "Tanya Detail",
       },
     ],
+    gasProblems: {
+      eyebrow: "Problem Operasional",
+      title: "Ketika operasional mulai sulit dipantau secara manual.",
+      description:
+        "Saat pesanan, stok, approval, laporan, dan komunikasi harian mulai berjalan di banyak tempat, namun bisnis butuh sistem yang dapat dipercaya tanpa harus langsung membeli software besar.",
+      items: [
+        {
+          title: "Data Masih Tersebar",
+          description:
+            "Informasi penting ada di catatan kertas, WhatsApp, Excel, spreadsheet, atau file berbeda sehingga sulit dijadikan satu sumber data.",
+        },
+        {
+          title: "Tracking Sering Manual",
+          description:
+            "Status pekerjaan, order, stok, atau request internal masih dicek satu per satu dan rawan terlewat.",
+        },
+        {
+          title: "Pekerjaan Berulang",
+          description:
+            "Rekap data, follow-up, pembuatan dokumen, dan laporan rutin menyita waktu tim setiap hari.",
+        },
+        {
+          title: "Sulit Melihat Gambaran Bisnis",
+          description:
+            "Owner dan tim sulit membaca performa, bottleneck, atau prioritas karena data belum tampil dalam dashboard yang mudah dipantau.",
+        },
+      ],
+    },
+    gasAudience: {
+      eyebrow: "Cocok Untuk",
+      title: "Untuk bisnis yang ingin mulai merapikan operasional.",
+      description:
+        "GAS Web App cocok untuk UMKM, bisnis berkembang, individu, freelancer, owner, admin, dan tim internal yang ingin mengubah proses harian menjadi alur kerja yang lebih jelas.",
+      note:
+        "Tidak harus langsung membangun sistem besar. Anda bisa mulai dari satu proses paling penting terlebih dahulu.",
+      items: [
+        {
+          title: "Bisnis masih manual",
+          description:
+            "Cocok untuk operasional yang masih memakai catatan kertas, buku tulis, atau koordinasi lisan.",
+        },
+        {
+          title: "Tim berbasis WhatsApp",
+          description:
+            "Bantu rapikan alur request, reminder, tracking status, dan rekap yang sebelumnya tersebar di chat.",
+        },
+        {
+          title: "Pengguna Excel atau spreadsheet",
+          description:
+            "Ubah data yang sudah ada menjadi form, dashboard, approval, dan laporan yang lebih mudah digunakan.",
+        },
+        {
+          title: "Owner, admin, dan freelancer",
+          description:
+            "Bangun sistem internal ringan untuk CRM sederhana, inventory, order tracking, reporting, atau document automation.",
+        },
+      ],
+    },
     gasBenefits: [
       {
         title: "Tanpa Server Tambahan",
@@ -397,9 +455,9 @@ export const siteCopy = {
           "Database menggunakan Google Sheets, sehingga data tetap transparan, mudah dicek, dan bisa dikelola sendiri.",
       },
       {
-        title: "Familiar untuk Tim",
+        title: "Mudah Diadaptasi Tim",
         subtitle:
-          "Tim lebih cepat beradaptasi karena sistem menggunakan spreadsheet yang sudah umum dipakai dalam operasional bisnis.",
+          "Alur sistem dibuat sederhana mengikuti kebiasaan kerja tim, baik yang sebelumnya manual, memakai WhatsApp, Excel, maupun spreadsheet.",
       },
       {
         title: "Terhubung ke Google Workspace",
@@ -943,15 +1001,15 @@ export const siteCopy = {
       },
       gas: {
         eyebrow: "01 / GAS",
-        title: "GAS Web Business Application",
+        title: "Build a Cleaner, Automated, and Much More Affordable Business Operation System",
         description:
-          "Digitra develops custom Google Apps Script (GAS) business systems to simplify daily operations, automate repetitive workflows, and centralize your business data into one efficient dashboard, everything is built to save time and reduce manual work.",
+          "Digitra helps businesses build internal web apps with Google Apps Script to manage data tracking, approvals, reports, workflow automation, and daily operations - suitable for manual processes and teams that have started going digital.",
         learnMore: "Learn more",
         detail: {
           eyebrow: "GAS Automation Detail",
-          title: "An operational system framework that can be customized.",
+          title: "A custom operational system without enterprise software costs.",
           description:
-            "This area is prepared to explain modules, data flow, and GAS system examples. Later you can add dashboard screenshots, approval forms, or sample reports.",
+            "A GAS Web App can support tracking, approvals, dashboards, reporting, workflow automation, simple CRM, inventory, order tracking, and document automation in a practical internal system.",
           imageLabel: "GAS dashboard image placeholder",
           groups: [
             {
@@ -1068,6 +1126,64 @@ export const siteCopy = {
         button: "Ask for details",
       },
     ],
+    gasProblems: {
+      eyebrow: "Operational Problems",
+      title: "When operations become hard to monitor manually.",
+      description:
+        "When orders, stock, approvals, reports, and daily coordination start living in too many places, the business needs a cleaner system without jumping straight to enterprise software.",
+      items: [
+        {
+          title: "Scattered Data",
+          description:
+            "Important information is spread across paper notes, WhatsApp, Excel, spreadsheets, or separate files.",
+        },
+        {
+          title: "Manual Tracking",
+          description:
+            "Work status, orders, stock, or internal requests still need to be checked one by one.",
+        },
+        {
+          title: "Repetitive Work",
+          description:
+            "Data recaps, follow-ups, document creation, and routine reports take up team time every day.",
+        },
+        {
+          title: "Hard to See the Big Picture",
+          description:
+            "Owners and teams struggle to read performance, bottlenecks, and priorities because the data is not yet visible in a simple dashboard.",
+        },
+      ],
+    },
+    gasAudience: {
+      eyebrow: "Best Fit",
+      title: "For businesses that want cleaner operations.",
+      description:
+        "GAS Web App is suitable for MSMEs, growing businesses, individuals, freelancers, owners, admins, and internal teams that want to turn daily processes into clearer workflows.",
+      note:
+        "You do not need to build a large system immediately. You can start from the single most important process first.",
+      items: [
+        {
+          title: "Manual businesses",
+          description:
+            "Useful for operations that still rely on paper notes, notebooks, or verbal coordination.",
+        },
+        {
+          title: "WhatsApp-based teams",
+          description:
+            "Helps organize requests, reminders, status tracking, and recaps that used to be scattered in chat.",
+        },
+        {
+          title: "Excel or spreadsheet users",
+          description:
+            "Turn existing data into forms, dashboards, approvals, and reports that are easier to use.",
+        },
+        {
+          title: "Owners, admins, and freelancers",
+          description:
+            "Build a lightweight internal system for simple CRM, inventory, order tracking, reporting, or document automation.",
+        },
+      ],
+    },
     gasBenefits: [
       {
         title: "No Extra Server",
@@ -1085,9 +1201,9 @@ export const siteCopy = {
           "The database uses Google Sheets, so your data stays transparent, easy to check, and manageable by your own team.",
       },
       {
-        title: "Familiar for the Team",
+        title: "Easy for Teams to Adopt",
         subtitle:
-          "Teams adapt faster because the system uses spreadsheets that are already common in business operations.",
+          "The system flow is designed around how the team already works, whether the process was manual, WhatsApp-based, Excel-based, or spreadsheet-based.",
       },
       {
         title: "Connected to Google Workspace",
