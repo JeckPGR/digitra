@@ -85,8 +85,8 @@ export const siteCopy = {
         secondaryCta: "Lihat Layanan",
       },
       heroStats: [
-        { value: "3+", label: "Tahun Pengalaman" },
-        { value: "12+", label: "Proyek Selesai" },
+        { value: "5+", label: "Tahun Pengalaman" },
+        { value: "50+", label: "Proyek Selesai" },
         { value: "100%", label: "Tepat Waktu" },
         { value: "24/7", label: "VIP Support" },
       ],
@@ -374,9 +374,9 @@ export const siteCopy = {
         button: "Tanya Detail ",
       },
       {
-        title: "Aplikasi Kasir Fashion & Grosir",
+        title: "Aplikasi Manajemen usaha Laundry Sepatu",
         description:
-          "Sistem POS dan manajemen pesanan terintegrasi untuk bisnis ritel dan grosir fashion, dilengkapi dengan manajemen persediaan, pelacakan transaksi, serta pemantauan perkembangan pesanan internal bagi admin dan pelanggan. Sistem ini membantu bisnis menghadirkan pengalaman pemesanan yang lebih terorganisir dan profesional.",
+          "Sistem manajemen laundry sepatu dengan kasir/POS untuk input order cepat, tracking status 8 tahap, kalender deadline, pembayaran fleksibel, link invoice dan tracking customer, serta laporan analitik profit. Dirancang agar alur order masuk, pengerjaan, pembayaran, sampai customer menerima hasil bisa dipantau lebih rapi dan profesional.",
         button: "Tanya Detail",
       },
     ],
@@ -482,6 +482,10 @@ export const siteCopy = {
     ],
     gasShowcases: [
       {
+        title: "Shoe Laundry Management",
+        image: "/GAS/BusinessShoeLaundry.png",
+      },
+      {
         title: "Fashion Retail POS",
         image: "/GAS/BusinessFashion-V2.png",
       },
@@ -492,10 +496,6 @@ export const siteCopy = {
       {
         title: "F&B Business Management",
         image: "/GAS/BusinessFnB-V2.png",
-      },
-      {
-        title: "Job Application System",
-        image: "/GAS/JobApplication-V2.png",
       },
     ],
     websiteShowcases: [
@@ -825,8 +825,8 @@ export const siteCopy = {
         secondaryCta: "View Services",
       },
       heroStats: [
-        { value: "1+", label: "Years Experience" },
-        { value: "12+", label: "Projects Delivered" },
+        { value: "5+", label: "Years Experience" },
+        { value: "50+", label: "Projects Delivered" },
         { value: "100%", label: "On-Time Delivery" },
         { value: "24/7", label: "VIP Support" },
       ],
@@ -1120,9 +1120,9 @@ export const siteCopy = {
         button: "Ask for details",
       },
       {
-        title: "Fashion & Wholesale POS App",
+        title: "Shoe Laundry Business Management App",
         description:
-          "An integrated POS and order management system for fashion retail and wholesale businesses, featuring inventory management, transaction tracking, and internal order progress tracking for both admin and customers. helping businesses provide a more organized and professional ordering experience.",
+          "A shoe laundry management system with POS for fast order input, 8-stage status tracking, deadline calendar, flexible payments, invoice and customer tracking links, plus profit analytics reports. Built so incoming orders, work progress, payments, and completed jobs can be monitored in a cleaner and more professional flow.",
         button: "Ask for details",
       },
     ],
@@ -1228,6 +1228,10 @@ export const siteCopy = {
     ],
     gasShowcases: [
       {
+        title: "Shoe Laundry Management",
+        image: "/GAS/BusinessShoeLaundry.png",
+      },
+      {
         title: "Fashion Retail POS",
         image: "/GAS/BusinessFashion-V2.png",
       },
@@ -1238,10 +1242,6 @@ export const siteCopy = {
       {
         title: "F&B Business Management",
         image: "/GAS/BusinessFnB-V2.png",
-      },
-      {
-        title: "Job Application System",
-        image: "/GAS/JobApplication-V2.png",
       },
     ],
     websiteShowcases: [

@@ -2,7 +2,7 @@ import type { AnchorHTMLAttributes, ReactNode } from "react";
 
 type WhatsAppCtaProps = AnchorHTMLAttributes<HTMLAnchorElement> & {
   children: ReactNode;
-  tone?: "solid" | "outline" | "text" | "blue";
+  tone?: "solid" | "outline" | "text" | "blue" | "primary";
 };
 
 export function WhatsAppCta({
@@ -18,6 +18,8 @@ export function WhatsAppCta({
       "border border-whatsapp !text-whatsapp hover:bg-whatsapp hover:!text-white",
     text: "!text-whatsapp hover:!text-whatsapp-strong",
     blue: "border border-accent !text-accent hover:bg-accent hover:!text-white",
+    primary:
+      "bg-accent !text-accent-foreground hover:bg-accent-strong hover:!text-white",
   }[tone];
 
   const shapeClass =

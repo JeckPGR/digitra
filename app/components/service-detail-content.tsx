@@ -9,6 +9,8 @@ import { PageDecor } from "./page-decor";
 import { ProductImageModal } from "./product-image-modal";
 import { WhatsAppCta } from "./whatsapp-cta";
 
+const gasProductDetailHref = "https://sites.google.com/view/shoes-laundry/digitra";
+
 type DetailKind = "gas" | "website";
 
 type ServiceDetailContentProps = {
@@ -31,6 +33,10 @@ const CATEGORY_COLORS: Record<string, { badge: string; bar: string }> = {
   HR: {
     badge: "border-sky-500/30 bg-sky-500/15 text-sky-400",
     bar: "bg-sky-400",
+  },
+  Laundry: {
+    badge: "border-teal-500/30 bg-teal-500/15 text-teal-300",
+    bar: "bg-teal-300",
   },
   "Company Profile": {
     badge: "border-amber-500/30 bg-amber-500/15 text-amber-300",
@@ -55,6 +61,7 @@ function inferCategory(title: string): string {
   if (/booking|barber|paja/i.test(title)) return "Booking App";
   if (/landing|tani/i.test(title)) return "Landing Page";
   if (/fashion|retail|pos/i.test(title)) return "Retail";
+  if (/laundry|shoe|sepatu/i.test(title)) return "Laundry";
   if (/reseller/i.test(title)) return "Reseller";
   if (/f&b|fnb|food|resto/i.test(title)) return "F&B";
   if (/job|hr|rekrut/i.test(title)) return "HR";
@@ -87,7 +94,11 @@ export function ServiceDetailContent({ kind }: ServiceDetailContentProps) {
           benefitsTitle:
             "Solusi ringan untuk merapikan workflow bisnis tanpa server tambahan.",
           exampleTitle: isGas ? "Showcase aplikasi GAS" : "Showcase website",
+          productIntro:
+            "Berikut produk generik top selling kami yang siap dijual",
           packageTitle: isGas ? "Format pengerjaan" : "Paket awal",
+          askDetail: "Tanya Detail",
+          productDetail: "Pelajari Detail",
           ctaEyebrow: "Custom System",
           ctaTitle: "Ingin sistem custom mengikuti bisnis Anda?",
           ctaDescription:
@@ -105,7 +116,11 @@ export function ServiceDetailContent({ kind }: ServiceDetailContentProps) {
           benefitsTitle:
             "A lightweight way to organize business workflows without an extra server.",
           exampleTitle: isGas ? "GAS app showcase" : "Website showcase",
+          productIntro:
+            "Here are our top-selling generic products, ready to sell",
           packageTitle: isGas ? "Work format" : "Starter packages",
+          askDetail: "Ask for details",
+          productDetail: "Learn Details",
           ctaEyebrow: "Custom System",
           ctaTitle: "Want a system custom-built for your business?",
           ctaDescription:
@@ -268,6 +283,11 @@ export function ServiceDetailContent({ kind }: ServiceDetailContentProps) {
             <h2 className="mt-3 text-4xl font-semibold leading-tight sm:text-5xl">
               {labels.exampleTitle}
             </h2>
+            {isGas ? (
+              <p className="mt-4 max-w-2xl text-sm leading-7 text-muted">
+                {labels.productIntro}
+              </p>
+            ) : null}
           </div>
 
           <div
@@ -355,6 +375,25 @@ export function ServiceDetailContent({ kind }: ServiceDetailContentProps) {
                     <p className="text-base font-semibold leading-tight">{item.title}</p>
                     {/* accent underline */}
                     <div className={`mt-3 h-0.5 w-8 rounded-full ${colors.bar}`} />
+                    {isGas ? (
+                      <div className="mt-4 grid gap-2">
+                        <a
+                          className="inline-flex h-10 items-center justify-center rounded-full bg-transparent px-4 text-sm font-semibold text-accent transition hover:bg-accent/10 hover:text-accent-strong"
+                          href={gasProductDetailHref}
+                          rel="noreferrer"
+                          target="_blank"
+                        >
+                          {labels.productDetail}
+                        </a>
+                        <WhatsAppCta
+                          className="h-10 px-4"
+                          href={whatsappLink(`custom ${item.title}`, language)}
+                          tone="primary"
+                        >
+                          {labels.askDetail}
+                        </WhatsAppCta>
+                      </div>
+                    ) : null}
                   </div>
                 </article>
               );

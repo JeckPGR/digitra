@@ -9,6 +9,8 @@ import { PackageTabs } from "./package-tabs";
 import { PageDecor } from "./page-decor";
 import { WhatsAppCta } from "./whatsapp-cta";
 
+const gasProductDetailHref = "https://sites.google.com/view/shoes-laundry/digitra";
+
 export function ServicesContent() {
   const { copy, language } = useLanguage();
   const {
@@ -20,6 +22,12 @@ export function ServicesContent() {
   } = copy;
   const learnMoreLabel =
     language === "id" ? "Pelajari Lebih Lanjut" : "Learn more";
+  const gasProductIntro =
+    language === "id"
+      ? "Berikut produk generik top selling kami yang siap dijual"
+      : "Here are our top-selling generic products, ready to sell";
+  const productDetailLabel =
+    language === "id" ? "Pelajari Detail" : "Learn Details";
 
   return (
     <main className="page-transition flex-1 bg-surface text-surface-foreground">
@@ -59,6 +67,9 @@ export function ServicesContent() {
               <p className="mt-5 text-sm leading-7 text-muted">
                 {servicesPage.gas.description}
               </p>
+              <p className="mt-4 text-sm font-semibold leading-7 text-surface-foreground">
+                {gasProductIntro}
+              </p>
               <Link
                 className="mt-6 hidden h-11 items-center justify-center rounded-full bg-accent px-5 text-sm font-semibold text-accent-foreground transition hover:bg-accent-strong hover:text-white lg:inline-flex"
                 href="/services/gas"
@@ -78,13 +89,23 @@ export function ServicesContent() {
                   <p className="mt-5 flex-1 text-sm leading-7 text-muted">
                     {item.description}
                   </p>
-                  <WhatsAppCta
-                    className="mt-6 h-11 px-4"
-                    href={whatsappLink(`custom ${item.title}`, language)}
-                    tone="blue"
-                  >
-                    {item.button}
-                  </WhatsAppCta>
+                  <div className="mt-6 grid gap-2">
+                    <a
+                      className="inline-flex h-11 items-center justify-center rounded-full bg-transparent px-4 text-sm font-semibold text-accent transition hover:bg-accent/10 hover:text-accent-strong"
+                      href={gasProductDetailHref}
+                      rel="noreferrer"
+                      target="_blank"
+                    >
+                      {productDetailLabel}
+                    </a>
+                    <WhatsAppCta
+                      className="h-11 px-4"
+                      href={whatsappLink(`custom ${item.title}`, language)}
+                      tone="primary"
+                    >
+                      {item.button}
+                    </WhatsAppCta>
+                  </div>
                 </article>
               ))}
             </div>

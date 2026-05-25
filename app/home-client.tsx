@@ -28,6 +28,11 @@ const workShowcases = [
     image: "/lancom/TaniPremium.Landing.png",
   },
   {
+    title: "Shoe Laundry Management",
+    label: "GAS Automation",
+    image: "/GAS/BusinessShoeLaundry.png",
+  },
+  {
     title: "Fashion Retail POS",
     label: "GAS Automation",
     image: "/GAS/BusinessFashion-V2.png",
