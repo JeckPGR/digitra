@@ -1,54 +1,24 @@
 "use client";
 
+import { ArrowLeft } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { whatsappLink } from "../lib/site";
 import { useLanguage } from "./language-provider";
-import { PageDecor } from "./page-decor";
 import { ProductImageModal } from "./product-image-modal";
 import { WhatsAppCta } from "./whatsapp-cta";
 
 const designShowcases = [
-  {
-    title: "Brosur",
-    image: "/Design/Brosur.jpeg",
-  },
-  {
-    title: "JWS Graphic",
-    image: "/Design/DesignGrafis-JWS.jpeg",
-  },
-  {
-    title: "StudioIn Graphic",
-    image: "/Design/DesignGrafis-StudioIn.jpeg",
-  },
-  {
-    title: "Bakery Logo",
-    image: "/Design/Logo-Bakery.jpeg",
-  },
-  {
-    title: "Fresh Laundry Logo",
-    image: "/Design/Logo-FreshLaundry.jpeg",
-  },
-  {
-    title: "Jokiwithsora Logo",
-    image: "/Design/Logo-Jokiwithsora.jpeg",
-  },
-  {
-    title: "Kelra Logo",
-    image: "/Design/Logo-Kelra.jpeg",
-  },
-  {
-    title: "MakPhung Logo",
-    image: "/Design/Logo-MakPhung.jpeg",
-  },
-  {
-    title: "Studio Logo",
-    image: "/Design/Logo-Studio.jpeg",
-  },
-  {
-    title: "Teras Graha Logo",
-    image: "/Design/Logo-TerasGraha.jpeg",
-  },
+  { title: "Brosur", image: "/Design/Brosur.jpeg" },
+  { title: "JWS Graphic", image: "/Design/DesignGrafis-JWS.jpeg" },
+  { title: "StudioIn Graphic", image: "/Design/DesignGrafis-StudioIn.jpeg" },
+  { title: "Bakery Logo", image: "/Design/Logo-Bakery.jpeg" },
+  { title: "Fresh Laundry Logo", image: "/Design/Logo-FreshLaundry.jpeg" },
+  { title: "Jokiwithsora Logo", image: "/Design/Logo-Jokiwithsora.jpeg" },
+  { title: "Kelra Logo", image: "/Design/Logo-Kelra.jpeg" },
+  { title: "MakPhung Logo", image: "/Design/Logo-MakPhung.jpeg" },
+  { title: "Studio Logo", image: "/Design/Logo-Studio.jpeg" },
+  { title: "Teras Graha Logo", image: "/Design/Logo-TerasGraha.jpeg" },
 ] as const;
 
 export function SocmedServiceContent() {
@@ -57,19 +27,19 @@ export function SocmedServiceContent() {
   const labels =
     language === "id"
       ? {
-          back: "Kembali ke Services",
-          eyebrow: "Social Media Studio",
+          back: "Kembali ke Layanan",
+          eyebrow: "Social Media & Creative Studio",
           title:
-            "Feed design, logo, dan brosur yang membuat brand terlihat lebih rapi.",
+            "Feed design, logo, dan materi promosi yang membuat brand tampil lebih kredibel.",
           description:
-            "Digitra membantu bisnis menyiapkan visual brand yang konsisten untuk kebutuhan media sosial, identitas usaha, dan materi promosi.",
+            "Digitra membantu bisnis menyiapkan visual brand yang konsisten untuk kebutuhan media sosial, identitas usaha, dan materi kampanye iklan.",
           primaryCta: "Diskusi Paket Design",
           secondaryCta: "Lihat Alur",
           overviewLabel: "Detail layanan",
           detailTitle:
             "Paket visual brand untuk feed, logo, dan brosur yang siap dipakai.",
           detailDescription:
-            "Layanan ini mencakup desain feed media sosial, logo usaha, dan brosur promosi yang disesuaikan dengan karakter brand, target audiens, serta kebutuhan campaign.",
+            "Mencakup desain feed media sosial, logo usaha, dan materi promosi yang disesuaikan dengan karakter brand serta target kampanye Anda.",
           showcaseEyebrow: "Design Showcase",
           showcaseTitle: "Contoh visual dari portfolio design Digitra.",
           processEyebrow: "Workflow Khusus",
@@ -88,30 +58,30 @@ export function SocmedServiceContent() {
         }
       : {
           back: "Back to Services",
-          eyebrow: "Social Media Studio",
+          eyebrow: "Social Media & Creative Studio",
           title:
-            "Feed design, logos, and brochures that make your brand look cleaner.",
+            "Feed design, logos, and promo assets that make your brand look sharper.",
           description:
-            "Digitra helps businesses prepare consistent brand visuals for social media, business identity, and promotional materials.",
+            "Digitra prepares cohesive brand visuals for social media, business identity, and campaign materials.",
           primaryCta: "Discuss Design Package",
           secondaryCta: "See Workflow",
           overviewLabel: "Service detail",
           detailTitle:
-            "Brand visuals for feeds, logos, and brochures that are ready to use.",
+            "Brand visuals for feeds, logos, and brochures ready to deploy.",
           detailDescription:
-            "This service covers social media feed design, business logos, and promotional brochures shaped around the brand character, audience, and campaign needs.",
+            "Covers social media feed design, business logos, and promotional materials tailored to your brand character and audience.",
           showcaseEyebrow: "Design Showcase",
           showcaseTitle: "Visual examples from Digitra's design portfolio.",
           processEyebrow: "Special Workflow",
           processTitle: "From business brief to ready-to-use brand visuals.",
-          closingTitle: "Ready to make your brand visuals cleaner?",
+          closingTitle: "Ready to polish your brand visuals?",
           closingDescription:
-            "Send your feed, logo, or brochure needs. Digitra will shape a design direction that fits your brand, campaign, and budget.",
+            "Send your feed, logo, or brochure needs. Digitra will shape a design direction that fits your brand and budget.",
           closingCta: "Start on WhatsApp",
           steps: [
             "Map brand character, target audience, and visual needs.",
             "Create mood direction, design concepts, and visual components.",
-            "Produce feed design, logo, or brochure assets based on the agreed scope.",
+            "Produce feed design, logo, or brochure assets based on scope.",
           ],
           deliverables: ["Feed design", "Logo", "Brochure"],
         };
@@ -119,32 +89,32 @@ export function SocmedServiceContent() {
   const carouselItems = [...designShowcases, ...designShowcases];
 
   return (
-    <main className="page-transition flex-1 overflow-hidden bg-surface text-surface-foreground">
-      <section className="relative overflow-hidden px-5 py-12 sm:px-8 sm:py-14 lg:px-10 lg:py-24">
-        <PageDecor tone="services" />
-        <div className="relative mx-auto grid max-w-7xl gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
+    <main className="flex-1 overflow-hidden bg-surface text-foreground">
+      <section className="border-b border-slate-200/80 bg-[radial-gradient(ellipse_75%_45%_at_50%_0%,rgba(37,99,235,0.06),transparent)] px-4 py-10 sm:px-6 sm:py-16 lg:px-8">
+        <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[1fr_0.95fr] lg:items-center">
           <div>
             <Link
-              className="inline-flex h-10 items-center rounded-full border border-border bg-card px-4 text-sm font-semibold text-muted transition hover:border-accent hover:text-accent"
+              className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3.5 text-xs font-semibold text-slate-700 transition hover:bg-slate-50"
               href="/services"
             >
-              {labels.back}
+              <ArrowLeft className="h-3.5 w-3.5" />
+              <span>{labels.back}</span>
             </Link>
-            <p className="mt-10 text-sm font-semibold uppercase tracking-[0.18em] text-accent">
+            <p className="mt-7 text-xs font-semibold uppercase tracking-[0.16em] text-accent">
               {labels.eyebrow}
             </p>
-            <h1 className="mt-5 max-w-4xl text-5xl font-semibold leading-[0.96] tracking-normal sm:text-7xl">
+            <h1 className="mt-4 text-4xl font-semibold leading-[1.08] tracking-tight text-slate-950 sm:text-5xl">
               {labels.title}
             </h1>
-            <p className="mt-7 max-w-2xl text-base leading-8 text-muted sm:text-lg">
+            <p className="mt-5 max-w-2xl text-base leading-7 text-slate-600">
               {labels.description}
             </p>
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-7 flex flex-wrap gap-3">
               <WhatsAppCta href={whatsappLink("paket design visual", language)}>
                 {labels.primaryCta}
               </WhatsAppCta>
               <a
-                className="inline-flex h-12 items-center justify-center rounded-full border border-accent bg-card px-6 text-sm font-semibold text-accent transition hover:bg-accent hover:text-white"
+                className="inline-flex h-11 items-center justify-center rounded-xl border border-slate-200 bg-white px-5 text-sm font-semibold text-slate-800 transition hover:bg-slate-50"
                 href="#workflow"
               >
                 {labels.secondaryCta}
@@ -152,23 +122,23 @@ export function SocmedServiceContent() {
             </div>
           </div>
 
-          <div className="socmed-glow relative rounded-lg border border-border bg-card p-5 sm:p-7">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">
+          <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs sm:p-7">
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">
               {labels.overviewLabel}
             </p>
-            <h2 className="mt-4 text-3xl font-semibold leading-tight sm:text-4xl">
+            <h2 className="mt-3 text-2xl font-semibold leading-tight text-slate-950 sm:text-3xl">
               {labels.detailTitle}
             </h2>
-            <p className="mt-5 text-sm leading-7 text-muted">
+            <p className="mt-3 text-sm leading-7 text-slate-600">
               {labels.detailDescription}
             </p>
-            <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3">
+            <div className="mt-6 grid grid-cols-1 gap-2.5 sm:grid-cols-3">
               {labels.deliverables.map((item) => (
                 <div
-                  className="rounded-md border border-border bg-surface/50 px-3 py-4"
+                  className="rounded-xl border border-slate-200 bg-surface-subtle px-3 py-3 text-center"
                   key={item}
                 >
-                  <p className="text-xs font-semibold uppercase tracking-[0.12em] text-accent">
+                  <p className="text-xs font-semibold uppercase tracking-[0.1em] text-accent">
                     {item}
                   </p>
                 </div>
@@ -178,19 +148,19 @@ export function SocmedServiceContent() {
         </div>
       </section>
 
-      <section className="relative overflow-hidden py-12 sm:py-14 lg:py-24">
-        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
-          <p className="text-sm font-semibold uppercase tracking-[0.18em] text-accent">
+      <section className="bg-surface-subtle py-14 sm:py-20">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent">
             {labels.showcaseEyebrow}
           </p>
-          <h2 className="mt-3 max-w-3xl text-4xl font-semibold leading-tight sm:text-5xl">
+          <h2 className="mt-3 max-w-2xl text-3xl font-semibold leading-tight text-slate-950 sm:text-4xl">
             {labels.showcaseTitle}
           </h2>
         </div>
 
-        <div className="mt-10 space-y-5">
+        <div className="mt-9 space-y-4">
           <div className="socmed-carousel overflow-hidden">
-            <div className="socmed-carousel-track flex w-max gap-5 px-5 sm:px-8 lg:px-10">
+            <div className="socmed-carousel-track flex w-max gap-4 px-4 sm:px-6 lg:px-8">
               {carouselItems.map((item, index) => (
                 <ShowcaseImage item={item} key={`${item.image}-${index}`} />
               ))}
@@ -198,7 +168,7 @@ export function SocmedServiceContent() {
           </div>
           <div className="socmed-carousel overflow-hidden">
             <div
-              className="socmed-carousel-track flex w-max gap-5 px-5 sm:px-8 lg:px-10"
+              className="socmed-carousel-track flex w-max gap-4 px-4 sm:px-6 lg:px-8"
               data-direction="reverse"
             >
               {carouselItems.map((item, index) => (
@@ -212,44 +182,40 @@ export function SocmedServiceContent() {
         </div>
       </section>
 
-      <section
-        className="relative overflow-hidden px-5 py-12 sm:px-8 sm:py-14 lg:px-10 lg:py-24"
-        id="workflow"
-      >
-        <PageDecor align="right" tone="process" />
-        <div className="relative mx-auto grid max-w-7xl gap-8 lg:grid-cols-[0.8fr_1.2fr]">
+      <section className="bg-white px-4 py-14 sm:px-6 sm:py-20 lg:px-8" id="workflow">
+        <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.18em] text-accent">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent">
               {labels.processEyebrow}
             </p>
-            <h2 className="mt-3 text-4xl font-semibold leading-tight sm:text-5xl">
+            <h2 className="mt-3 text-3xl font-semibold leading-tight text-slate-950 sm:text-4xl">
               {labels.processTitle}
             </h2>
           </div>
           <div className="grid gap-4 md:grid-cols-3">
             {labels.steps.map((step, index) => (
               <article
-                className="rounded-lg border border-border bg-card p-6"
+                className="card-cluely rounded-2xl bg-surface-subtle p-6"
                 key={step}
               >
-                <span className="grid h-10 w-10 place-items-center rounded-full bg-accent text-sm font-semibold text-accent-foreground">
+                <span className="grid h-9 w-9 place-items-center rounded-xl bg-accent font-mono text-xs font-semibold text-white">
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <p className="mt-5 text-sm leading-7 text-muted">{step}</p>
+                <p className="mt-4 text-sm leading-6 text-slate-700">{step}</p>
               </article>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="px-5 pb-16 sm:px-8 sm:pb-20 lg:px-10 lg:pb-28">
-        <div className="socmed-glow mx-auto max-w-7xl rounded-lg border border-border bg-card p-6 sm:p-10">
+      <section className="bg-white px-4 pb-16 sm:px-6 sm:pb-24 lg:px-8">
+        <div className="mx-auto max-w-6xl rounded-2xl border border-slate-200 bg-surface-subtle p-6 sm:p-10">
           <div className="grid gap-6 lg:grid-cols-[1fr_auto] lg:items-center">
             <div>
-              <h2 className="text-4xl font-semibold leading-tight">
+              <h2 className="text-2xl font-semibold leading-tight text-slate-950 sm:text-3xl">
                 {labels.closingTitle}
               </h2>
-              <p className="mt-4 max-w-2xl text-sm leading-7 text-muted">
+              <p className="mt-3 max-w-2xl text-sm leading-7 text-slate-600">
                 {labels.closingDescription}
               </p>
             </div>
@@ -269,18 +235,18 @@ function ShowcaseImage({
   item: (typeof designShowcases)[number];
 }) {
   return (
-    <article className="group w-[180px] shrink-0 overflow-hidden rounded-lg border border-border bg-card shadow-card sm:w-[220px]">
+    <article className="group w-[170px] shrink-0 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs sm:w-[210px]">
       <ProductImageModal
         alt={`${item.title} showcase`}
         className="relative block w-full cursor-zoom-in overflow-hidden border-0 bg-transparent p-0 text-left"
         src={item.image}
       >
-        <div className="relative aspect-[4/5] overflow-hidden bg-surface">
+        <div className="relative aspect-[4/5] overflow-hidden bg-slate-50">
           <Image
             alt={`${item.title} showcase`}
-            className="object-cover object-center transition duration-500 group-hover:scale-[1.025]"
+            className="object-cover object-center transition duration-500 group-hover:scale-[1.03]"
             fill
-            sizes="(min-width: 1024px) 220px, 180px"
+            sizes="(min-width: 1024px) 210px, 170px"
             src={item.image}
           />
         </div>

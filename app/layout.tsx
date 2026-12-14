@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Inter, JetBrains_Mono, Plus_Jakarta_Sans } from "next/font/google";
 import Script from "next/script";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
@@ -8,25 +9,45 @@ import { ThemeProvider } from "./components/theme-provider";
 import { getSiteUrl } from "./lib/seo";
 import "./globals.css";
 
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+  display: "swap",
+});
+
+const jakarta = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  variable: "--font-jakarta",
+  weight: ["500", "600", "700", "800"],
+  display: "swap",
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-jetbrains-mono",
+  weight: ["400", "500", "600"],
+  display: "swap",
+});
+
 const siteUrl = getSiteUrl();
-const siteTitle = "Digitra | Solusi Web, Automasi Operasional & Visual Branding";
+const siteTitle =
+  "Digitra | AI-Augmented IT Talent, Fast-Track Project & Spesialis Efisiensi AI";
 const siteDescription =
-  "Penuhi semua kebutuhan digital bisnis Anda di satu tempat. Digitra melayani pembuatan website, sistem automasi operasional (GAS), hingga visual branding.";
+  "Eksekusi digital 2–3x lebih cepat dan biaya setengahnya dengan talenta IT, spesialis efisiensi AI di bisnis Anda, kurasi senior engineer (human-in-the-loop), serta sistem GAS keamanan tingkat tinggi.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: siteTitle,
   description: siteDescription,
   keywords: [
-    "all in one digital agency",
-    "solusi digital terpadu",
-    "jasa web development",
+    "ai augmented it outsourcing",
+    "spesialis efisiensi ai umkm",
+    "solusi ai oriented bisnis",
+    "jasa web cepat umkm",
+    "otomasi operasional umkm",
+    "google apps script high security",
     "jasa pembuatan landing page",
-    "jasa automasi bisnis",
-    "sistem operasional bisnis",
-    "jasa visual branding",
-    "jasa desain logo",
-    "desain feeds sosial media",
+    "automasi whatsapp bisnis",
     "digitra",
   ],
   alternates: {
@@ -79,12 +100,13 @@ export default function RootLayout({
     <html
       lang="id"
       data-scroll-behavior="smooth"
-      className="h-full antialiased"
+      data-theme="light"
+      className={`${inter.variable} ${jakarta.variable} ${jetbrainsMono.variable} h-full light antialiased`}
       suppressHydrationWarning
     >
       <body className="min-h-full bg-surface text-foreground">
         <Script id="digitra-init" strategy="beforeInteractive">
-          {`try{var t=localStorage.getItem('digitra-theme')==='light'?'light':'dark';var l=localStorage.getItem('digitra-language')==='en'?'en':'id';document.documentElement.dataset.theme=t;document.documentElement.classList.toggle('light',t==='light');document.documentElement.lang=l}catch(e){}`}
+          {`try{var l=localStorage.getItem('digitra-language')==='en'?'en':'id';document.documentElement.dataset.theme='light';document.documentElement.classList.add('light');document.documentElement.lang=l}catch(e){}`}
         </Script>
         <ThemeProvider>
           <LanguageProvider>

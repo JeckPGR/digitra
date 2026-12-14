@@ -9,7 +9,7 @@ import {
   type ReactNode,
 } from "react";
 
-export type Theme = "dark" | "light";
+export type Theme = "light" | "dark";
 
 type ThemeContextValue = {
   theme: Theme;
@@ -20,32 +20,23 @@ type ThemeContextValue = {
 const ThemeContext = createContext<ThemeContextValue | null>(null);
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
-  const [theme, setThemeState] = useState<Theme>("dark");
+  const [theme, setThemeState] = useState<Theme>("light");
 
   useEffect(() => {
-    const frame = window.requestAnimationFrame(() => {
-      setThemeState(
-        window.localStorage.getItem("digitra-theme") === "light"
-          ? "light"
-          : "dark",
-      );
-    });
-
-    return () => window.cancelAnimationFrame(frame);
-  }, []);
-
-  useEffect(() => {
-    document.documentElement.dataset.theme = theme;
-    document.documentElement.classList.toggle("light", theme === "light");
-    window.localStorage.setItem("digitra-theme", theme);
+    document.documentElement.dataset.theme = "light";
+    document.documentElement.classList.add("light");
+    try {
+      window.localStorage.setItem("digitra-theme", "light");
+    } catch {
+      // Ignore storage failures in restricted contexts.
+    }
   }, [theme]);
 
   const value = useMemo<ThemeContextValue>(
     () => ({
       theme,
       setTheme: setThemeState,
-      toggleTheme: () =>
-        setThemeState((current) => (current === "dark" ? "light" : "dark")),
+      toggleTheme: () => setThemeState("light"),
     }),
     [theme],
   );

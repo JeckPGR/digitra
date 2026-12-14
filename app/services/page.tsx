@@ -1,9 +1,10 @@
 import { ServicesContent } from "../components/services-content";
 
 export const metadata = {
-  title: "Jasa Website, Automation & Desain Logo - Digitra",
+  title:
+    "Layanan AI-Augmented IT Talent, Fast-Track Project & Spesialis Efisiensi AI - Digitra",
   description:
-    "Layanan Digitra mencakup pembuatan website, GAS automation, company profile, landing page, jasa desain logo, brosur, poster, dan feeds Instagram profesional.",
+    "Layanan eksekusi digital Digitra: AI-Augmented IT Outsourcing, Fast-Track Project Handling (website, app, aset visual), serta penempatan Spesialis Efisiensi AI & sistem GAS keamanan tingkat tinggi.",
   alternates: {
     canonical: "/services",
   },

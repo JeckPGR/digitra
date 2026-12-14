@@ -1,5 +1,6 @@
 "use client";
 
+import { Check } from "lucide-react";
 import { useMemo, useState } from "react";
 import { whatsappLink } from "../lib/site";
 import { useLanguage } from "./language-provider";
@@ -46,21 +47,24 @@ export function PackageTabs({
   );
 
   return (
-    <div className="mt-12">
-      <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
-        <div className="max-w-3xl">
-          <h3 className="text-2xl font-semibold">{active.label}</h3>
-          <p className="mt-3 text-sm leading-7 text-muted-dark">
+    <div className="mt-10">
+      <div className="flex flex-col justify-between gap-4 rounded-2xl border border-slate-200 bg-surface-subtle p-4 sm:p-5 md:flex-row md:items-center">
+        <div className="max-w-2xl">
+          <h3 className="text-lg font-semibold text-slate-950 sm:text-xl">
+            {active.label}
+          </h3>
+          <p className="mt-1 text-sm leading-6 text-slate-600">
             {active.description}
           </p>
         </div>
-        <div className="grid grid-cols-2 rounded-full border border-border-dark bg-surface/10 p-1 text-sm font-semibold text-muted-dark">
+
+        <div className="grid shrink-0 grid-cols-2 rounded-xl border border-slate-200 bg-white p-1 text-xs font-semibold sm:text-sm">
           {tabs.map((tab) => (
             <button
-              className={`rounded-full px-4 py-2 transition ${
+              className={`whitespace-nowrap rounded-lg px-4 py-2 transition ${
                 activeTab === tab.key
-                  ? "bg-accent text-accent-foreground shadow-accent"
-                  : "hover:text-panel-foreground"
+                  ? "bg-accent text-white shadow-xs"
+                  : "text-slate-600 hover:bg-slate-50 hover:text-slate-900"
               }`}
               key={tab.key}
               onClick={() => setActiveTab(tab.key)}
@@ -72,60 +76,54 @@ export function PackageTabs({
         </div>
       </div>
 
-      <div className="tab-panel mt-6 grid gap-5 lg:grid-cols-2" key={activeTab}>
+      <div className="mt-6 grid gap-6 md:grid-cols-2" key={activeTab}>
         {packages.map((item) => (
           <article
-            className={`group relative isolate flex h-full min-w-0 flex-col overflow-hidden rounded-xl border p-7 transition duration-300 hover:-translate-y-1 ${
+            className={`flex h-full min-w-0 flex-col rounded-2xl border bg-white p-6 transition sm:p-8 ${
               item.featured
-                ? "border-accent bg-card text-card-foreground shadow-accent"
-                : "border-border-dark bg-surface/10 text-panel-foreground hover:border-accent/70"
+                ? "border-accent shadow-card ring-1 ring-accent/15"
+                : "border-slate-200 shadow-xs hover:border-slate-300"
             }`}
             key={`${active.label}-${item.name}`}
           >
-            <div className="absolute inset-x-0 top-0 h-1 bg-accent" />
-            <div
-              className={`absolute -right-16 -top-16 h-36 w-36 rounded-full bg-accent/10 blur-2xl transition duration-300 group-hover:bg-accent/20 ${
-                item.featured ? "opacity-100" : "opacity-60"
-              }`}
-            />
-            <div className="relative z-10 flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
-              <div className="min-w-0">
-                <p className="text-sm font-semibold text-accent">
-                  {item.label}
-                </p>
-                <h4 className="mt-2 text-2xl font-semibold">{item.name}</h4>
-              </div>
-              <div className="sm:text-right">
-                <p className="whitespace-nowrap text-2xl font-semibold">
-                  {item.price}
-                </p>
-                <span className="mt-2 inline-flex rounded-full border border-accent/35 bg-accent/10 px-3 py-1 text-xs font-semibold text-accent">
-                  {item.features.length}{" "}
-                  {language === "id" ? "poin" : "benefits"}
-                </span>
-              </div>
+            <div className="flex items-center justify-between gap-3">
+              <span
+                className={`inline-flex rounded-full px-2.5 py-0.5 text-xs font-semibold ${
+                  item.featured
+                    ? "bg-accent text-white"
+                    : "bg-slate-100 text-slate-600"
+                }`}
+              >
+                {item.label}
+              </span>
+              <span className="text-xs font-medium text-slate-500">
+                {item.features.length}{" "}
+                {language === "id" ? "poin cakupan" : "deliverables"}
+              </span>
             </div>
-            <ul
-              className={`relative z-10 mt-7 grid flex-1 gap-3 text-sm leading-6 sm:grid-cols-2 ${
-                item.featured ? "text-muted" : "text-muted-dark"
-              }`}
-            >
+
+            <div className="mt-4 flex flex-wrap items-baseline justify-between gap-2 border-b border-slate-100 pb-5">
+              <h4 className="text-2xl font-semibold text-slate-950">
+                {item.name}
+              </h4>
+              <p className="whitespace-nowrap text-3xl font-semibold tracking-tight text-slate-950">
+                {item.price}
+              </p>
+            </div>
+
+            <ul className="mt-5 flex-1 space-y-2.5 text-sm leading-6 text-slate-700">
               {item.features.map((feature) => (
-                <li
-                  className={`flex gap-3 border-t pt-3 ${
-                    item.featured ? "border-border" : "border-border-dark"
-                  }`}
-                  key={feature}
-                >
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+                <li className="flex items-start gap-2.5" key={feature}>
+                  <Check className="mt-1 h-4 w-4 shrink-0 text-accent" />
                   <span>{feature}</span>
                 </li>
               ))}
             </ul>
+
             <WhatsAppCta
-              className="relative z-10 mt-7 h-11 w-full px-5"
+              className="mt-7 h-11 w-full px-5"
               href={whatsappLink(`${active.label} ${item.name}`, language)}
-              tone="blue"
+              tone={item.featured ? "primary" : "outline"}
             >
               {copy.whatsapp.askPackage}
             </WhatsAppCta>

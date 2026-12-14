@@ -12,7 +12,7 @@ export const languages: {
 
 export const siteConfig = {
   name: "Digitra",
-  fullName: "Digitra Digital Transformation",
+  fullName: "Digitra AI-Augmented Engineering & Digital Execution",
   founded: "2025",
   email: "digitraofficialid@gmail.com",
   whatsappNumber: "6285177896515",
@@ -21,160 +21,320 @@ export const siteConfig = {
 export const siteCopy = {
   id: {
     site: {
-      tagline: "Partner Tepercaya untuk Evolusi Digital",
-      menuTitle: "Menu",
-      contactTitle: "Kontak",
+      tagline:
+        "Talenta IT & Eksekusi Digital Berbasis AI-Augmented Workflow untuk UMKM",
+      footerSummary:
+        "Partner eksekusi digital dan talenta IT berbasis AI workflow yang dikurasi tenaga ahli (human-in-the-loop) — rilis 2–3x lebih cepat dengan biaya efisien untuk UMKM & bisnis berkembang.",
+      availabilityBadge: "Slot Konsultasi & Spesialis AI Tersedia Minggu Ini",
+      navCta: "Konsultasi Gratis",
+      menuTitle: "Navigasi",
+      contactTitle: "Konsultasi Langsung",
       contactDescription:
-        "Digitalisasikan bisnis Anda. Konsultasikan kebutuhan otomasi, website, hingga identitas visual brand Anda bersama kami.",
-      contactCta: "Mulai Konsultasi Gratis",
+        "Ceritakan kendala operasional atau target proyek digital Anda. Kami bantu petakan solusi yang paling cepat dan hemat budget.",
+      contactCta: "Chat via WhatsApp",
       copyright: "All rights reserved.",
     },
     theme: {
-      switchLabel: "Ganti mode warna",
+      switchLabel: "Mode tampilan",
       dark: "Malam",
-      light: "Pagi",
+      light: "Terang",
     },
     navLinks: [
       { href: "/", label: "Beranda" },
       { href: "/services", label: "Layanan" },
+      { href: "/services/gas", label: "GAS Security" },
       { href: "/contact", label: "Kontak" },
     ],
     whatsapp: {
-      defaultTopic: "konsultasi website",
-      newBriefTopic: "brief proyek baru",
-      startProjectLabel: "Mulai proyek di WhatsApp",
+      defaultTopic: "konsultasi solusi digital AI-augmented",
+      newBriefTopic: "konsultasi brief proyek atau penempatan spesialis AI",
+      startProjectLabel: "Mulai konsultasi di WhatsApp",
       chatUs: "Chat Kami",
-      chatWhatsApp: "Hubungi Kami",
+      chatWhatsApp: "Konsultasi Gratis",
       packageWebsite: "WhatsApp Paket Website",
-      customGas: "Custom GAS",
+      customGas: "Custom GAS Keamanan Tinggi",
       askPackage: "Diskusikan Kebutuhan Anda",
       consultViaWhatsApp: "Konsultasi via WhatsApp",
       openWhatsApp: "Hubungi via WhatsApp",
     },
     serviceHighlights: [
       {
-        title: "GAS Web Business Application",
+        title: "AI-Augmented IT Outsourcing",
+        href: "/services#outsourcing",
+        eyebrow: "01 · Talenta Terkurasi",
+        summary:
+          "Developer, automation engineer, hingga kreator video/aset AI yang bekerja dengan coding agent & workflow AI—eksekusi 2–3x lebih cepat tanpa biaya gaji tim besar.",
+      },
+      {
+        title: "Fast-Track Project Handling",
+        href: "/services#company-profile",
+        eyebrow: "02 · Rilis Hitungan Hari",
+        summary:
+          "Pengerjaan website, company profile, aplikasi bisnis, hingga aset kreatif siap pakai dalam hitungan hari/minggu, bukan berbulan-bulan.",
+      },
+      {
+        title: "Penempatan Spesialis Efisiensi AI",
         href: "/services/gas",
-        eyebrow: "Automation",
+        eyebrow: "03 · Solusi AI-Oriented",
         summary:
-          "Sistem Google Apps Script untuk dashboard, approval, reporting, dan workflow bisnis yang berulang.",
-      },
-      {
-        title: "Company Profile & Landing Page",
-        href: "/services/company-profile-landing-page",
-        eyebrow: "Website",
-        summary:
-          "Halaman profesional yang menjelaskan value bisnis, membangun trust, dan mengarahkan klien ke CTA.",
-      },
-      {
-        title: "Design",
-        href: "/services/designs",
-        eyebrow: "Brand Visual",
-        summary:
-          "Jasa desain logo, brosur, poster, dan feeds Instagram profesional dengan harga bersaing untuk brand yang ingin tampil konsisten.",
+          "Kami menempatkan spesialis yang paham AI langsung di bisnis Anda untuk membedah alur kerja, menaikkan efisiensi tim, dan merancang solusi berbasis AI.",
       },
     ],
     home: {
       hero: {
-        eyebrow: "Digital Transformation Studio",
-        titlePrefix: "Membawa Bisnis Anda Tumbuh di",
-        titleAccent: "Era Digital",
+        badge: "AI-Augmented Talent · Kurasi Senior Engineer",
+        titleStart: "Bangun Sistem, Web & Konten",
+        titleMuted: "3x Lebih Cepat,",
+        titleEnd: "Biaya Setengahnya.",
         description:
-          "Digitra merancang website, automation, dan visual brand yang membuat bisnis terlihat lebih terpercaya dan lebih mudah dijelaskan.",
-        primaryCta: "Mulai Sekarang",
+          "Developer, spesialis efisiensi AI, dan kreator kami memadukan kecepatan workflow AI dengan kurasi senior engineer (human-in-the-loop)—rapi, aman, langsung siap dipakai bisnis Anda.",
+        primaryCta: "Konsultasi Gratis",
         secondaryCta: "Lihat Layanan",
+        trustLine: "50+ Proyek & Sistem Rilis · Rata-rata 4–14 Hari Kerja",
+      },
+      comparison: {
+        eyebrow: "Mengapa Digitra",
+        title: "Kecepatan AI, dengan standar kerapian tenaga ahli.",
+        description:
+          "Agensi konvensional lambat dan mahal; memakai AI mentah tanpa ahli menghasilkan sistem rapuh. Digitra menyatukan keduanya.",
+        traditionalTitle: "Vendor / Agensi Tradisional",
+        traditionalBadge: "Cara Lama",
+        digitraTitle: "AI-Augmented Talent Digitra",
+        digitraBadge: "Standar Baru",
+        rows: [
+          {
+            metric: "Kecepatan Rilis",
+            traditional: "1–3 bulan penuh rapat dan revisi berlarut",
+            digitra: "4–14 hari kerja (2–3x lebih cepat)",
+          },
+          {
+            metric: "Efisiensi Biaya",
+            traditional: "Overhead agensi & biaya tim besar yang mahal",
+            digitra: "Hemat 50–70%, sesuai skala dan prioritas UMKM",
+          },
+          {
+            metric: "Kualitas & Keamanan",
+            traditional: "Sering template kaku atau AI mentah tanpa audit",
+            digitra: "Human-in-the-Loop QA + audit keamanan senior engineer",
+          },
+          {
+            metric: "Dampak Operasional",
+            traditional: "Sekadar kirim file, tim klien bingung pakai",
+            digitra: "Spesialis AI kami mendampingi langsung hingga alur tim efisien",
+          },
+        ],
+      },
+      pillars: {
+        eyebrow: "3 Pilar Layanan Utama",
+        title: "Satu partner eksekusi untuk teknologi, otomasi, dan aset bisnis.",
+        description:
+          "Pilih model kerja yang paling sesuai dengan fase bisnis Anda—dari menyewa talenta, memborong proyek cepat jadi, hingga otomasi operasional menyeluruh.",
+        featured: {
+          tag: "Pilar 01 · Paling Diminati Founder",
+          title: "AI-Augmented IT Outsourcing",
+          description:
+            "Akses talenta developer, automation engineer, hingga kreator video/aset AI yang menguasai coding agent dan AI production pipeline setiap hari.",
+          bullets: [
+            "Output setara tim senior dengan biaya jauh lebih hemat",
+            "Sudah terlatih menggunakan AI coding, otomasi, & aset kreatif",
+            "Seluruh hasil dikurasi dan diaudit senior engineer",
+          ],
+          cta: "Request Talenta",
+        },
+        cards: [
+          {
+            tag: "Pilar 02 · Rilis Hitungan Hari",
+            title: "Fast-Track Project Handling",
+            description:
+              "Pengerjaan utuh website company profile, landing page konversi, web app internal, hingga konten & video promosi berbasis AI dalam hitungan hari/minggu.",
+            examples: [
+              "Landing Page & Company Profile (3–7 hari)",
+              "Custom Web App / Booking / Katalog",
+              "Desain Brand, Feeds & Produksi Video AI",
+            ],
+            href: "/services",
+            cta: "Lihat Paket Proyek",
+          },
+          {
+            tag: "Pilar 03 · Embedded AI Specialist",
+            title: "Penempatan Spesialis Efisiensi AI",
+            description:
+              "Orang yang paham AI ditempatkan langsung di tim Anda untuk mencari celah efisiensi operasional, memangkas kerja manual, dan membangun solusi yang AI-oriented.",
+            examples: [
+              "Audit bottleneck operasional & alur kerja berbasis AI",
+              "Otomasi admin, WhatsApp bisnis, stok & hitung HPP",
+              "Integrasi Google Workspace & sistem GAS aman",
+            ],
+            href: "/services/gas",
+            cta: "Pelajari Solusi AI & GAS",
+          },
+        ],
+        showcaseTitle: "Hasil nyata yang sudah langsung dipakai bisnis klien",
+        showcaseSubtitle:
+          "Klik gambar mana saja untuk melihat detail antarmuka sistem dan website produksi kami.",
+      },
+      gasSecurity: {
+        eyebrow: "GAS Versi Keamanan Tingkat Tinggi",
+        title: "Otomasi Google Workspace tanpa biaya server, dengan proteksi data tingkat enterprise.",
+        description:
+          "Ringan berjalan di Google Apps Script tanpa sewa VPS bulanan, namun dirancang dengan kontrol akses dan sanitasi data ketat agar operasional UMKM aman.",
+        ctaPrimary: "Konsultasi Sistem GAS",
+        ctaSecondary: "Detail Arsitektur GAS",
+        pillars: [
+          {
+            title: "Zero Third-Party Leakage",
+            badge: "100% Milik Klien",
+            description:
+              "Database tetap di Google Drive & Sheets akun bisnis Anda, bukan di server pihak ketiga.",
+          },
+          {
+            title: "RBAC & Audit Log",
+            badge: "Kontrol Akses",
+            description:
+              "Hak akses Owner, Admin, dan Kasir dipisah ketat lengkap dengan log aktivitas.",
+          },
+          {
+            title: "Validasi Server-Side",
+            badge: "Anti Manipulasi",
+            description:
+              "Sanitasi input dan proteksi formula injection mencegah manipulasi stok atau nota.",
+          },
+          {
+            title: "Isolasi Token Terenkripsi",
+            badge: "PropertiesService",
+            description:
+              "API key WhatsApp dan webhook disimpan terisolasi di server, tidak terekspos di client.",
+          },
+        ],
+      },
+      workflow: {
+        eyebrow: "Cara Kerja (Human-in-the-Loop)",
+        title: "AI mempercepat fondasi. Manusia berpengalaman menjaga kualitas & keamanan.",
+        description:
+          "Empat langkah terstruktur dari bedah masalah hingga sistem benar-benar jalan di operasional bisnis Anda.",
+        steps: [
+          {
+            step: "01",
+            title: "Bedah Masalah & Scope Konkret",
+            badge: "Hari 1",
+            description:
+              "Kami memetakan bottleneck bisnis atau target proyek Anda menjadi daftar fitur jelas, timeline pasti, dan estimasi biaya transparan.",
+          },
+          {
+            step: "02",
+            title: "Eksekusi Berbasis AI Workflow",
+            badge: "2–3x Lebih Cepat",
+            description:
+              "Talenta kami memanfaatkan coding agent, automation pipeline, dan AI tools terkurasi untuk membangun arsitektur serta UI jauh lebih cepat.",
+          },
+          {
+            step: "03",
+            title: "Kurasi & Audit Senior (Human-in-the-Loop)",
+            badge: "Quality & Security",
+            description:
+              "Senior engineer memeriksa logika bisnis, responsivitas mobile & laptop, serta keamanan data sebelum hasil dikirimkan ke Anda.",
+          },
+          {
+            step: "04",
+            title: "Serah Terima Siap Pakai & Pendampingan",
+            badge: "Production Ready",
+            description:
+              "Sistem langsung live, disertai panduan singkat tim, penyerahan penuh source code / akses Google Workspace, dan support pasca-rilis.",
+          },
+        ],
       },
       heroStats: [
-        { value: "5+", label: "Tahun Pengalaman" },
-        { value: "50+", label: "Proyek Selesai" },
-        { value: "100%", label: "Tepat Waktu" },
-        { value: "24/7", label: "VIP Support" },
+        { value: "3x", label: "Eksekusi Lebih Cepat" },
+        { value: "50+", label: "Proyek & Sistem Rilis" },
+        { value: "65%", label: "Efisiensi Biaya IT" },
+        { value: "100%", label: "Kurasi Senior Engineer" },
       ],
       process: {
-        eyebrow: "Yang Kami Kerjakan",
-        title: "Dapatkan tim digital khusus dengan biaya yang lebih efisien.",
+        eyebrow: "Cara Kerja",
+        title: "Dapatkan tim digital berkecepatan AI dengan kontrol tenaga ahli.",
         description:
-          "Kami membantu brand dan bisnis berkembang lewat website modern, aplikasi bisnis, serta desain visual yang tidak hanya menarik, tetapi juga efektif menyampaikan nilai bisnis Anda kepada klien.",
+          "Kami membantu UMKM dan bisnis berkembang membangun sistem operasional, website, dan aset digital lebih cepat dengan biaya jauh lebih efisien.",
         items: [
           {
             title: "Scope jelas",
-            text: "Kebutuhan bisnis dipetakan dulu agar halaman, fitur, dan revisi punya arah yang konkret.",
+            text: "Kebutuhan bisnis dipetakan dulu agar fitur, workflow, dan timeline punya target konkret.",
           },
           {
-            title: "Visual rapi",
-            text: "Layout, warna, dan copy disusun agar brand terlihat modern tanpa mengorbankan keterbacaan.",
+            title: "Kecepatan AI + Kurasi Ahli",
+            text: "AI mempercepat eksekusi harian, sementara engineer senior memastikan kode rapi dan aman.",
           },
           {
-            title: "Siap dipakai",
-            text: "Website dan sistem dibangun responsive, mudah dibagikan, dan siap menjadi kanal digital utama.",
+            title: "Siap dipakai tim",
+            text: "Website, dashboard, dan otomasi langsung responsif, mudah dioperasikan, dan siap jalan.",
           },
         ],
       },
       serviceSection: {
         eyebrow: "Layanan Kami",
-        title: "Kami bantu bagian digital yang paling berdampak.",
+        title: "Solusi digital yang langsung berdampak pada efisiensi dan omzet.",
         exploreCta: "Pelajari Lebih Lanjut",
         chips: [
-          "Landing Page",
-          "Company Profile",
-          "GAS Automation",
-          "Logo Design",
-          "Social Media",
-          "SEO Basic",
-          "Copywriting",
+          "AI IT Outsourcing",
+          "Fast-Track Web & App",
+          "AI-Oriented Ops",
+          "High-Security GAS",
+          "WhatsApp Automation",
+          "Video & Brand Assets",
         ],
       },
       testimonials: {
-        eyebrow: "Testimoni",
-        title: "Apa yang dikatakan pelanggan kami",
+        eyebrow: "Testimoni Klien",
+        title: "Dipakai nyata dalam operasional harian bisnis UMKM.",
         items: [
           {
             quote:
-              "Fitur otomatisasi HPP-nya benar-benar menyelamatkan bisnis saya. Sekarang saya bisa tracking profit asli tiap hari, plus riwayat keluar masuk bahan baku tercatat sangat detail. Jujur, dengan harga langganan yang sangat terjangkau, aplikasi ini di luar ekspektasi dan sangat membantu operasional harian coffee shop kami.",
+              "Fitur otomatisasi HPP-nya benar-benar menyelamatkan bisnis saya. Sekarang saya bisa tracking profit asli tiap hari, plus riwayat keluar masuk bahan baku tercatat sangat detail. Dengan biaya yang sangat terjangkau, aplikasi ini jauh melampaui ekspektasi.",
             name: "Fahmi Rizal",
             role: "Owner, Kala Kopi Kiosk",
           },
           {
             quote:
-              "Sistem manajemen F&B ini bikin dapur dan kasir jadi jauh lebih sinkron. Dulu pusing hitung margin tiap menu, sekarang potong stok dan hitung bahan baku sudah otomatis. Enggak nyangka dengan biaya yang murah, kafe kami bisa punya sistem manajemen internal se-powerful ini.",
+              "Sistem manajemen F&B ini bikin dapur dan kasir jadi jauh lebih sinkron. Dulu pusing hitung margin tiap menu, sekarang potong stok dan hitung bahan baku sudah otomatis. Enggak nyangka kafe kami bisa punya sistem se-powerful ini secepat itu.",
             name: "Sarah Amalia",
             role: "Operations Manager, Tropis Eatery & Space",
           },
           {
             quote:
-              "Kesan pertamanya: keren banget! Desain company profile-nya eksklusif dan sama sekali gak kelihatan kayak pakai template pasaran. Pengerjaannya juga super cepat, cuma 4 hari udah jadi 4 halaman yang informasinya sangat detail. Harganya termasuk sangat murah untuk kualitas website sebagus ini.",
+              "Kesan pertamanya: keren banget! Desain company profile-nya eksklusif dan sama sekali gak kelihatan kayak template pasaran. Pengerjaannya juga super cepat, cuma 4 hari udah jadi 4 halaman yang informasinya detail dengan biaya sangat masuk akal.",
             name: "Andry",
             role: "Founder, tanipremium.id",
           },
         ],
       },
       faq: {
-        eyebrow: "FAQ",
-        title: "Sebelum kita mulai",
-        cta: "Hubungi Kami ",
+        eyebrow: "Pertanyaan Umum",
+        title: "Hal yang sering ditanyakan pemilik bisnis",
+        cta: "Tanya Tim Digitra di WhatsApp",
       },
       closing: {
-        title: "Kata jelas. Visual kuat. Trust meningkat.",
+        eyebrow: "Mulai Sekarang · Konsultasi Tanpa Komitmen",
+        title: "Siap mempercepat eksekusi digital bisnis Anda minggu ini?",
         description:
-          "Website yang bagus bukan cuma terlihat modern. Ia harus menjelaskan siapa Anda, layanan apa yang dijual, dan alasan klien perlu percaya dalam beberapa detik pertama.",
-        cta: "Mulai bersama Digitra",
+          "Ceritakan kebutuhan website, otomasi admin/WhatsApp, sistem GAS keamanan tinggi, atau kebutuhan talenta AI-augmented Anda. Konsultasi awal 100% gratis.",
+        cta: "Konsultasi Gratis via WhatsApp",
+        secondaryCta: "Jadwalkan / Kirim Brief",
       },
       topics: {
-        getStarted: "memulai proyek digital",
-        faq: "diskusi paket website",
-        closing: "memulai proyek website",
+        getStarted: "konsultasi proyek atau talenta AI-augmented",
+        faq: "diskusi layanan Digitra untuk bisnis saya",
+        closing: "konsultasi gratis solusi digital UMKM",
       },
     },
     packageTabs: {
       landing: {
         label: "Landing Page",
         description:
-          "Sangat cocok untuk mempromosikan satu produk, menayangkan iklan, menguji ide bisnis, atau membuat halaman penjualan yang terfokus dengan potensi konversi yang tinggi.",
+          "Sangat cocok untuk mempromosikan satu produk, menayangkan iklan, menguji ide bisnis, atau membuat halaman penjualan yang terfokus dengan potensi konversi tinggi.",
       },
       company: {
         label: "Company Profile",
         description:
-          "Website bisnis profesional yang dirancang untuk memperkuat identitas merek, menampilkan layanan dan portofolio, serta membantu calon pelanggan lebih cepat mempercayai bisnis Anda.",
+          "Website bisnis profesional yang dirancang untuk memperkuat kredibilitas merek, menampilkan layanan dan portofolio, serta membuat calon klien lebih cepat percaya.",
       },
     },
     landingPackages: [
@@ -183,16 +343,16 @@ export const siteCopy = {
         price: "Rp 450.000",
         label: "Landing Page",
         features: [
-          "Durasi Pengerjaan 3-5 hari",
+          "Durasi Pengerjaan 3–5 hari",
           "4x revisi minor",
           "2x revisi mayor",
           "Maksimal 4 section",
-          "SEO dasar ",
-          "Responsive design",
-          "Copywriting tidak termasuk",
+          "SEO dasar",
+          "Responsive mobile & laptop",
+          "Copywriting dari klien",
           "Domain dan hosting tidak termasuk",
-          "Pengiriman kode sumber melalui GitHub / ZIP",
-          "Maintance 1 Bulan"
+          "Pengiriman kode sumber via GitHub / ZIP",
+          "Maintenance 1 Bulan",
         ],
       },
       {
@@ -201,18 +361,18 @@ export const siteCopy = {
         label: "Best Value",
         featured: true,
         features: [
-          "Durasi Pengerjaan 3-4 hari",
-          "layanan VIP",
+          "Durasi Pengerjaan 3–4 hari",
+          "Layanan prioritas VIP",
           "6x revisi minor",
-          "2 revisi mayor untuk layout",
+          "2x revisi mayor untuk layout",
           "Maksimal 7 section",
           "SEO Menengah",
-          "Responsive design",
-          "Animasi",
-          "Copywriting termasuk",
-          "Domain dan hosting termasuk (.com, .net, .online)",
-          "Pengiriman kode sumber melalui GitHub / ZIP",
-          "Maintance 3 Bulan"
+          "Responsive mobile & laptop",
+          "Interaksi & animasi halus",
+          "Copywriting profesional termasuk",
+          "Domain & hosting termasuk (.com, .net, .online)",
+          "Pengiriman kode sumber via GitHub / ZIP",
+          "Maintenance 3 Bulan",
         ],
       },
     ],
@@ -230,7 +390,7 @@ export const siteCopy = {
           "Konten teks dari klien",
           "SEO Basic",
           "Responsive mobile dan desktop",
-          "Pengiriman kode sumber melalui GitHub / ZIP",
+          "Pengiriman kode sumber via GitHub / ZIP",
           "Domain dan hosting tidak termasuk",
         ],
       },
@@ -241,14 +401,14 @@ export const siteCopy = {
         featured: true,
         features: [
           "Untuk perusahaan mapan dan profesional",
-          "Durasi 4-7 hari dengan VIP dan fast response",
+          "Durasi 4–7 hari dengan VIP fast response",
           "4x revisi minor",
           "2x revisi mayor",
           "Maksimal 5 halaman",
           "Copywriting profesional dari bullet points",
           "Animasi ringan dan UI modern",
           "SEO Profesional (Metadata & Teknis)",
-          "Pengiriman kode sumber melalui GitHub / ZIP",
+          "Pengiriman kode sumber via GitHub / ZIP",
           "Domain dan hosting tidak termasuk",
         ],
       },
@@ -256,228 +416,246 @@ export const siteCopy = {
     servicesPage: {
       hero: {
         eyebrow: "Layanan Digitra",
-        title: "Layanan digital sederhana untuk pertumbuhan bisnis yang serius.",
+        title: "Eksekusi IT & sistem operasional cepat untuk UMKM dan bisnis berkembang.",
         description:
-          "Bangun fondasi digital bisnis Anda dengan layanan yang tepat: website profesional untuk menjelaskan bisnis, automation Google Apps Script untuk merapikan alur kerja internal, dan visual brand yang membuat bisnis tampil lebih konsisten, kredibel, dan mudah dipercaya.",
-        chips: ["Web", "Automation", "Design"],
+          "Mulai dari penyaluran talenta IT berbasis AI-augmented workflow, pengerjaan cepat website & aset digital (Fast-Track Project), hingga penempatan spesialis yang paham AI di bisnis Anda untuk efisiensi dan solusi AI-oriented.",
+        chips: ["AI Outsourcing", "Fast-Track Project", "AI Efficiency & GAS"],
+      },
+      outsourcing: {
+        eyebrow: "01 / AI-Augmented IT Outsourcing",
+        title: "Talenta IT & kreator AI terkurasi, 2–3x lebih produktif.",
+        description:
+          "Cocok untuk founder atau tim bisnis yang butuh tenaga eksekusi harian (Full-Stack Developer, Automation Engineer, hingga Kreator Video/Aset AI) tanpa biaya rekrutmen dan gaji tim besar. Setiap output tetap melalui quality check senior engineer.",
+        highlights: [
+          "Developer Full-Stack (Next.js, React, Node/Go/Python)",
+          "Automation & AI Workflow Engineer (WhatsApp, API, Vector DB)",
+          "AI Creative & Video Producer (Remotion, brand assets, feeds)",
+        ],
+        cta: "Diskusi Kebutuhan Talenta",
       },
       gas: {
-        eyebrow: "01 / Aplikasi Web GAS",
-        title: "Bangun Sistem Operasional Bisnis yang Rapi, Otomatis, dan Jauh Lebih Terjangkau",
+        eyebrow: "02 / Spesialis Efisiensi AI & Sistem GAS Aman",
+        title: "Solusi AI-Oriented & Sistem Operasional GAS High-Security",
         description:
-          "Digitra membantu bisnis membangun web app internal berbasis Google Apps Script untuk mengelola tracking data, approval, laporan, otomasi workflow, dan operasional harian - cocok untuk bisnis yang masih manual maupun yang sudah mulai digital.",
-        learnMore: "Pelajari lebih Lanjut",
+          "Spesialis kami yang paham AI turun langsung ke operasional bisnis Anda untuk menemukan celah efisiensi dan merancang solusi AI-oriented—didukung aplikasi Google Apps Script keamanan tinggi tanpa sewa server bulanan.",
+        learnMore: "Pelajari Arsitektur GAS",
         detail: {
-          eyebrow: "Detail GAS Automation",
-          title: "Sistem operasional custom tanpa biaya software enterprise.",
+          eyebrow: "Spesialis AI & GAS High-Security",
+          title: "Efisiensi operasional berbasis AI tanpa biaya software enterprise.",
           description:
-            "GAS Web App cocok untuk merapikan proses manual maupun digital: mulai dari tracking, approval, dashboard, reporting, workflow automation, CRM sederhana, inventory, order tracking, sampai document automation.",
-          imageLabel: "Placeholder gambar dashboard GAS",
+            "Dirancang agar tim Anda punya pendamping paham AI yang merapikan proses harian—mulai dari otomasi admin, tracking order, HPP otomatis, hingga POS dengan proteksi data ketat.",
+          imageLabel: "Dashboard operasional GAS Digitra",
           groups: [
             {
-              title: "Yang bisa dibuat",
+              title: "Arsitektur Keamanan Tinggi",
               items: [
-                "Dashboard dari Google Sheets",
-                "Form input dan validasi data",
-                "Approval bertahap dan notifikasi",
+                "Data 100% di Google Drive/Sheets milik klien (Zero 3rd-Party Storage)",
+                "Role-Based Access Control (Owner, Admin, Kasir) + Audit Trail",
+                "Server-side sanitization & token terisolasi di PropertiesService",
               ],
             },
             {
-              title: "Alur kerja",
+              title: "Cakupan Solusi AI-Oriented",
               items: [
-                "Mapping kebutuhan dan struktur data",
-                "Pembuatan prototype alur utama",
-                "Testing bersama data contoh",
+                "Otomasi rekap admin & notifikasi WhatsApp bisnis",
+                "Dashboard stok, HPP otomatis, & kasir/POS internal",
+                "Workflow approval bertahap & generator invoice PDF",
               ],
             },
             {
-              title: "Output awal",
+              title: "Output Siap Pakai",
               items: [
-                "Sistem GAS siap pakai",
-                "Dokumentasi penggunaan singkat",
-                "Rekomendasi pengembangan lanjutan",
+                "Aplikasi web GAS terpasang di Workspace klien",
+                "Dokumentasi & training singkat untuk tim operasional",
+                "Dukungan penyesuaian alur seiring pertumbuhan bisnis",
               ],
             },
           ],
         },
       },
       website: {
-        eyebrow: "02 / Website",
-        title: "Company Profile & Landing Page",
+        eyebrow: "03 / Fast-Track Project Handling",
+        title: "Company Profile, Landing Page & Web App",
         description:
-          "Website profesional yang dirancang untuk membantu bisnis membangun kredibilitas, menjelaskan layanan mereka dengan jelas, dan mengubah pengunjung menjadi pelanggan. Baik Anda membutuhkan halaman arahan yang terfokus untuk kampanye atau situs web profil perusahaan yang lengkap, Digitra menghadirkan pengalaman web yang responsif dan berorientasi pada konversi, yang disesuaikan dengan tujuan bisnis Anda.",
-        learnMore: "Pelajari Lebih Lanjut",
-        topic: "paket Company Profile dan Landing Page",
+          "Website dan aplikasi bisnis profesional yang dirilis dalam hitungan hari, bukan bulan. AI workflow mempercepat fondasi pengembangan, sementara tim desain dan senior engineer kami memastikan visual tajam, responsif di mobile/laptop, dan siap mengonversi pengunjung.",
+        learnMore: "Lihat Detail Website",
+        topic: "paket Fast-Track Website Company Profile dan Landing Page",
         detail: {
-          eyebrow: "Detail Website",
-          title: "Struktur halaman untuk menjelaskan bisnis dan penawaran.",
+          eyebrow: "Detail Website & Web App",
+          title: "Struktur halaman tajam untuk menjelaskan bisnis dan mendorong aksi.",
           description:
-            "Kerangka ini disiapkan untuk membandingkan kebutuhan Landing Page dan Company Profile. Area gambar bisa diisi mockup hero, section layanan, portfolio, atau tampilan responsive.",
-          imageLabel: "Placeholder gambar mockup website",
+            "Dibangun dengan Next.js modern tanpa template pasaran. Cocok untuk company profile, halaman kampanye iklan, katalog produk, hingga sistem booking.",
+          imageLabel: "Mockup website produksi Digitra",
           groups: [
             {
-              title: "Landing Page",
+              title: "Landing Page Konversi",
               items: [
-                "Fokus pada satu offer atau campaign",
-                "Copy diarahkan ke satu CTA utama",
-                "Cocok untuk validasi produk atau promo",
+                "Fokus pada satu penawaran atau campaign iklan",
+                "Copywriting diarahkan ke CTA WhatsApp / booking",
+                "Rilis cepat 3–4 hari kerja dengan SEO teknis",
               ],
             },
             {
-              title: "Company Profile",
+              title: "Company Profile & Web App",
               items: [
-                "Struktur halaman lebih lengkap",
-                "Menjelaskan profil, layanan, dan trust",
-                "Cocok untuk bisnis yang butuh kredibilitas",
+                "Struktur lengkap layanan, portofolio, dan kredibilitas",
+                "Responsif sempurna di HP maupun laptop",
+                "Source code penuh diserahkan via GitHub / ZIP",
               ],
             },
           ],
         },
       },
       design: {
-        eyebrow: "03 / Design",
-        title: "Jasa desain logo, brosur, dan feeds Instagram profesional.",
+        eyebrow: "04 / Brand Assets & Creative",
+        title: "Desain logo, materi promosi, dan konten media sosial profesional.",
         description:
-          "Digitra menyediakan layanan desain visual untuk membantu bisnis tampil lebih profesional, konsisten, dan siap untuk promosi baik secara daring maupun luring. Mulai dari logo dan materi promosi hingga konten media sosial — setiap desain dibuat untuk memperkuat identitas merek Anda dan menarik pelanggan secara visual.",
+          "Didukung alur kerja kreatif modern dan kurasi desainer berpengalaman untuk menghasilkan logo, brosur, poster, serta feed media sosial yang konsisten, bersih, dan siap pakai baik untuk iklan digital maupun cetak.",
         detail: {
-          title: "Desain visual yang dibuat sesuai kebutuhan brand dan budget.",
+          title: "Aset visual brand yang terkurasi dan ramah budget UMKM.",
           description:
-            "Setiap paket desain disusun agar bisnis mendapatkan visual yang profesional tanpa biaya berlebihan. Mulai dari logo usaha, desain brosur promosi, poster campaign, sampai jasa desain feeds Instagram profesional, Digitra menjaga proses brief, konsep, revisi, dan file akhir tetap jelas.",
+            "Setiap paket desain disusun dengan brief yang jelas, eksplorasi konsep yang relevan dengan pasar Anda, revisi transparan, dan file akhir lengkap siap cetak maupun upload.",
         },
       },
       workflow: {
-        eyebrow: "Workflow",
-        title: "Proses rapi, timeline jelas.",
+        eyebrow: "Workflow Eksekusi",
+        title: "Cepat berkat AI, rapi berkat kurasi tenaga ahli.",
       },
       faq: {
         eyebrow: "FAQ",
         title: "Sebelum kita mulai",
       },
       recommendation: {
-        title: "Butuh rekomendasi paket?",
+        title: "Bingung pilih layanan atau paket yang paling pas?",
         description:
-          "Kirim brief singkat, kami bantu petakan kebutuhan dan estimasi pengerjaan.",
-        cta: "Hubungi Digitra",
+          "Kirim brief singkat atau ceritakan masalah operasional Anda—kami bantu petakan solusi paling cepat dan hemat biaya.",
+        cta: "Konsultasi Gratis Sekarang",
       },
     },
     gasExamples: [
-       {
+      {
         title: "Aplikasi Manajemen Usaha Kuliner",
+        badge: "F&B + Auto HPP",
+        image: "/GAS/BusinessFnB-V2.png",
         description:
-          "Sistem manajemen bisnis F&B cerdas dengan sinkronisasi data real-time, perhitungan HPP produk otomatis, pengendalian persediaan, pelacakan pengeluaran, dan fitur POS terintegrasi — dirancang untuk membantu bisnis kuliner beroperasi lebih efisien sambil mempertahankan profitabilitas dan akurasi operasional.",
-        button: "Tanya Detail ",
+          "Sinkronisasi dapur-kasir real-time, hitung HPP otomatis, kontrol bahan baku, dan kasir POS terintegrasi di Google Workspace.",
+        button: "Tanya Detail",
       },
       {
         title: "Aplikasi Reseller Akun Premium",
+        badge: "Reseller & Billing",
+        image: "/GAS/BusinessAppPremium-V2.png",
         description:
-          "Sistem manajemen untuk bisnis penyewaan akun premium dan reseller, dilengkapi dengan pelacakan pelanggan, pengingat tanggal jatuh tempo sewa otomatis, manajemen transaksi, dan fitur loyalitas dinamis untuk meningkatkan pesanan berulang dan retensi pelanggan.",
-        button: "Tanya Detail ",
+          "Pelacakan pelanggan, pengingat jatuh tempo sewa otomatis, hak akses staf (RBAC), dan rekap profit akurat.",
+        button: "Tanya Detail",
       },
       {
-        title: "Aplikasi Manajemen usaha Laundry Sepatu",
+        title: "Aplikasi Manajemen Laundry Sepatu",
+        badge: "8-Stage Tracker",
+        image: "/GAS/BusinessShoeLaundry.png",
         description:
-          "Sistem manajemen laundry sepatu dengan kasir/POS untuk input order cepat, tracking status 8 tahap, kalender deadline, pembayaran fleksibel, link invoice dan tracking customer, serta laporan analitik profit. Dirancang agar alur order masuk, pengerjaan, pembayaran, sampai customer menerima hasil bisa dipantau lebih rapi dan profesional.",
+          "POS input order cepat, tracking status 8 tahap, kalender deadline, link invoice pelanggan, serta audit log.",
         button: "Tanya Detail",
       },
     ],
     gasProblems: {
-      eyebrow: "Problem Operasional",
-      title: "Ketika operasional mulai sulit dipantau secara manual.",
+      eyebrow: "Problem Operasional UMKM",
+      title: "Ketika operasional mulai bocor karena serba manual.",
       description:
-        "Saat pesanan, stok, approval, laporan, dan komunikasi harian mulai berjalan di banyak tempat, namun bisnis butuh sistem yang dapat dipercaya tanpa harus langsung membeli software besar.",
+        "Order tersebar di chat WhatsApp, stok tidak sinkron, HPP masih dikira-kira, dan spreadsheet rawan terhapus atau dimanipulasi staf tanpa jejak.",
       items: [
         {
-          title: "Data Masih Tersebar",
+          title: "Data Tersebar & Rawan Hilang",
           description:
-            "Informasi penting ada di catatan kertas, WhatsApp, Excel, spreadsheet, atau file berbeda sehingga sulit dijadikan satu sumber data.",
+            "Informasi penting tercecer di catatan kertas, chat pribadi, dan file Excel berbeda sehingga sulit diaudit.",
         },
         {
-          title: "Tracking Sering Manual",
+          title: "Spreadsheet Tanpa Proteksi",
           description:
-            "Status pekerjaan, order, stok, atau request internal masih dicek satu per satu dan rawan terlewat.",
+            "Semua staf bisa mengedit sel sensitif secara langsung tanpa pembatasan peran (RBAC) atau riwayat perubahan.",
         },
         {
-          title: "Pekerjaan Berulang",
+          title: "Rekap & Follow-up Menyita Waktu",
           description:
-            "Rekap data, follow-up, pembuatan dokumen, dan laporan rutin menyita waktu tim setiap hari.",
+            "Admin habis waktu menyalin ulang nota, mengecek status order satu per satu, dan membuat laporan harian.",
         },
         {
-          title: "Sulit Melihat Gambaran Bisnis",
+          title: "Profit Asli Tidak Terlihat",
           description:
-            "Owner dan tim sulit membaca performa, bottleneck, atau prioritas karena data belum tampil dalam dashboard yang mudah dipantau.",
+            "Owner kesulitan melihat margin bersih, kebocoran bahan baku, atau bottleneck tim secara real-time.",
         },
       ],
     },
     gasAudience: {
       eyebrow: "Cocok Untuk",
-      title: "Untuk bisnis yang ingin mulai merapikan operasional.",
+      title: "Sistem internal aman untuk bisnis yang bertumbuh.",
       description:
-        "GAS Web App cocok untuk UMKM, bisnis berkembang, individu, freelancer, owner, admin, dan tim internal yang ingin mengubah proses harian menjadi alur kerja yang lebih jelas.",
+        "Pendampingan Spesialis Efisiensi AI & GAS High-Security cocok untuk UMKM, bisnis F&B, jasa laundry/retail, distributor, hingga tim operasional yang ingin naik kelas tanpa biaya SaaS mahal.",
       note:
-        "Tidak harus langsung membangun sistem besar. Anda bisa mulai dari satu proses paling penting terlebih dahulu.",
+        "Tidak perlu membangun sistem raksasa sekaligus. Spesialis AI kami memetakan dan menyelesaikan satu proses paling krusial di bisnis Anda terlebih dahulu.",
       items: [
         {
-          title: "Bisnis masih manual",
+          title: "Bisnis masih manual / kertas",
           description:
-            "Cocok untuk operasional yang masih memakai catatan kertas, buku tulis, atau koordinasi lisan.",
+            "Transisi mulus dari nota tulis dan rekap harian ke aplikasi web internal yang simpel dipakai kasir dan admin.",
         },
         {
-          title: "Tim berbasis WhatsApp",
+          title: "Operasional berbasis WhatsApp",
           description:
-            "Bantu rapikan alur request, reminder, tracking status, dan rekap yang sebelumnya tersebar di chat.",
+            "Rapikan request order, reminder jatuh tempo, approval, dan notifikasi otomatis langsung terhubung ke sistem.",
         },
         {
-          title: "Pengguna Excel atau spreadsheet",
+          title: "Pengguna Excel / Google Sheets",
           description:
-            "Ubah data yang sudah ada menjadi form, dashboard, approval, dan laporan yang lebih mudah digunakan.",
+            "Ubah spreadsheet mentah menjadi aplikasi web berantarmuka bersih dengan validasi server-side dan proteksi akses.",
         },
         {
-          title: "Owner, admin, dan freelancer",
+          title: "Owner yang butuh kontrol penuh",
           description:
-            "Bangun sistem internal ringan untuk CRM sederhana, inventory, order tracking, reporting, atau document automation.",
+            "Data tetap 100% di Google Drive perusahaan Anda sendiri—aman dari vendor lock-in maupun biaya server bulanan.",
         },
       ],
     },
     gasBenefits: [
       {
-        title: "Tanpa Server Tambahan",
+        title: "Zero Server Overhead",
         subtitle:
-          "Mulai bangun aplikasi bisnis tanpa perlu menyewa atau mengelola server sendiri.",
+          "Berjalan langsung di infrastruktur Google Cloud / Workspace tanpa biaya sewa VPS atau database bulanan.",
       },
       {
-        title: "Lebih Hemat Biaya",
+        title: "100% Data Milik Klien",
         subtitle:
-          "Solusi custom yang lebih terjangkau karena dibangun langsung di atas ekosistem Google Workspace.",
+          "Seluruh database Google Sheets dan file Drive berada di akun bisnis Anda, transparan dan bebas vendor lock-in.",
       },
       {
-        title: "Data Tetap di Tangan Anda",
+        title: "RBAC & Audit Trail",
         subtitle:
-          "Database menggunakan Google Sheets, sehingga data tetap transparan, mudah dicek, dan bisa dikelola sendiri.",
+          "Pemisahan hak akses per jabatan (Owner, Manager, Admin, Kasir) lengkap dengan pencatatan log aktivitas.",
       },
       {
-        title: "Mudah Diadaptasi Tim",
+        title: "Server-Side Validation",
         subtitle:
-          "Alur sistem dibuat sederhana mengikuti kebiasaan kerja tim, baik yang sebelumnya manual, memakai WhatsApp, Excel, maupun spreadsheet.",
+          "Validasi input, sanitasi payload, dan anti formula injection menjaga integritas angka transaksi dan stok.",
       },
       {
-        title: "Terhubung ke Google Workspace",
+        title: "Secret Isolation",
         subtitle:
-          "Integrasikan workflow dengan Sheets, Gmail, Drive, Forms, Docs, dan Calendar dalam satu sistem yang rapi.",
+          "API key WhatsApp dan token rahasia disimpan di PropertiesService terisolasi, tidak pernah tampil di client-side.",
       },
       {
-        title: "Workflow Lebih Otomatis",
+        title: "Terhubung Google Workspace",
         subtitle:
-          "Kurangi pekerjaan manual seperti rekap data, approval, laporan, reminder, dan notifikasi berulang.",
+          "Sinkron otomatis dengan Gmail, Drive, Docs invoice, Calendar deadline, dan notifikasi WhatsApp.",
       },
       {
-        title: "Dibuat Sesuai Alur Bisnis",
+        title: "Dirancang Spesialis AI Kami",
         subtitle:
-          "Sistem dirancang mengikuti proses kerja bisnis Anda agar lebih relevan, praktis, dan mudah digunakan.",
+          "Alur UI dibuat sederhana mengikuti kebiasaan kerja tim di lapangan agar adopsi langsung mulus.",
       },
       {
-        title: "Cocok untuk Sistem Internal",
+        title: "Biaya Jauh Lebih Efisien",
         subtitle:
-          "Pilihan ideal untuk MVP, dashboard operasional, approval system, POS sederhana, inventory, dan tools internal bisnis.",
+          "Fungsionalitas setara software ERP ringan dengan investasi sekali bangun yang masuk akal untuk UMKM.",
       },
     ],
     gasShowcases: [
@@ -535,7 +713,7 @@ export const siteCopy = {
       {
         title: "Social Media Feeds",
         packages: [
-          "Paket feeds social media dibuat custom sesuai jumlah konten, gaya visual, target campaign, dan kebutuhan CTA copywriting. Chat terlebih dahulu agar scope dan estimasi lebih pas.",
+          "Paket feeds social media dibuat custom sesuai jumlah konten, gaya visual, target campaign, dan kebutuhan CTA copywriting.",
         ],
       },
     ],
@@ -547,7 +725,7 @@ export const siteCopy = {
           eyebrow: "Logo",
           title: "Logo Design",
           description:
-            "Pembuatan logo profesional untuk bisnis dan merek yang membutuhkan identitas visual yang kuat, mudah diingat, dan rapi, serta siap digunakan untuk keperluan komersial.",
+            "Pembuatan logo profesional untuk bisnis dan merek yang membutuhkan identitas visual yang kuat, mudah diingat, dan siap digunakan untuk keperluan komersial.",
           topic: "paket Logo Design",
           tiers: [
             {
@@ -586,7 +764,7 @@ export const siteCopy = {
           eyebrow: "Print & Promo",
           title: "Brosur / Poster",
           description:
-            "Desain promosi untuk menu, brosur, poster, kampanye, dan materi bisnis yang dirancang untuk menyampaikan informasi dengan jelas sekaligus mempertahankan tampilan yang profesional.",
+            "Desain promosi untuk menu, brosur, poster, kampanye, dan materi bisnis yang dirancang jelas dan profesional.",
           topic: "paket Brosur atau Poster",
           tiers: [
             {
@@ -623,18 +801,18 @@ export const siteCopy = {
         },
       ],
       feeds: {
-        eyebrow: "Social Media Feeds",
-        title: "Paket feed dibuat custom sesuai target konten.",
+        eyebrow: "Social Media Feeds & AI Creative",
+        title: "Paket feed dan aset konten dibuat custom sesuai target kampanye.",
         description:
-          "Desain feed Instagram dan media sosial khusus yang dibuat agar selaras dengan branding Anda, meningkatkan interaksi, dan menciptakan kehadiran bisnis anda di dunia digital terlihat lebih profesional.",
+          "Desain feed Instagram dan aset visual kampanye yang dikurasi profesional agar selaras dengan branding bisnis Anda dan langsung siap unggah.",
         topic: "paket feeds social media custom dengan CTA copywriting",
-        cta: "Diskusikan kebutuhan feeds Anda",
+        cta: "Diskusikan Kebutuhan Konten",
         detailHref: "/services/socmed",
         detailLabel: "Lihat Detail Feeds",
         highlights: [
           "Jumlah konten fleksibel",
-          "Arah visual brand",
-          "CTA copywriting",
+          "Arah visual brand konsisten",
+          "CTA copywriting tajam",
           "File siap upload",
         ],
       },
@@ -643,246 +821,402 @@ export const siteCopy = {
       {
         question: "Berapa harga jasa desain logo di Digitra?",
         answer:
-          "Harga jasa desain logo Digitra mulai dari Rp 200.000 untuk paket Starter. Paket ini sudah mencakup beberapa pilihan konsep, file siap pakai, dan revisi. Untuk brand yang membutuhkan tampilan lebih premium, tersedia paket Top dan Premium dengan konsep lebih banyak, 3D mockup, dan support yang lebih intensif. Biayanya tetap bersaing karena scope dibuat jelas sejak awal.",
+          "Harga jasa desain logo Digitra mulai dari Rp 200.000 untuk paket Starter yang sudah mencakup pilihan konsep, file siap pakai, dan revisi.",
       },
       {
         question: "Apakah Digitra menyediakan jasa desain feeds Instagram profesional?",
         answer:
-          "Ya. Digitra menyediakan jasa desain feeds Instagram profesional untuk bisnis yang ingin tampilan media sosial lebih rapi, konsisten, dan mudah dikenali. Desain dapat disesuaikan dengan warna brand, gaya konten, target audiens, dan kebutuhan campaign sehingga feed tidak hanya terlihat menarik, tetapi juga mendukung komunikasi bisnis.",
+          "Ya. Digitra menyediakan desain feeds Instagram profesional yang disesuaikan dengan warna brand, target audiens, dan CTA kampanye bisnis Anda.",
       },
       {
         question: "Berapa lama pembuatan desain brosur atau poster?",
         answer:
-          "Durasi pembuatan desain brosur atau poster biasanya bergantung pada jumlah desain, kelengkapan brief, dan tingkat revisi. Setelah materi seperti teks, logo, foto produk, dan referensi visual lengkap, Digitra dapat menyusun timeline yang jelas agar proses lebih cepat dan hasilnya tetap profesional.",
+          "Dengan alur kerja yang terstruktur, materi desain promosi standar biasanya selesai dalam 1–3 hari kerja setelah materi dasar lengkap.",
       },
       {
         question: "Apa saja file akhir yang didapat dari layanan desain Digitra?",
         answer:
-          "Digitra menyiapkan file akhir sesuai kebutuhan penggunaan, seperti format untuk upload media sosial, cetak brosur, presentasi, atau kebutuhan branding. Untuk paket logo, klien bisa mendapatkan semua format file yang dibutuhkan agar desain mudah dipakai di website, banner, kemasan, kartu nama, dan materi promosi lainnya.",
+          "Anda mendapatkan file siap upload untuk media sosial, file resolusi tinggi siap cetak, serta file sumber untuk paket logo.",
       },
       {
-        question: "Mengapa memilih Digitra untuk desain logo, brosur, dan media sosial?",
+        question: "Mengapa memilih Digitra untuk aset visual bisnis?",
         answer:
-          "Digitra cocok untuk bisnis yang ingin desain terlihat profesional tanpa proses yang rumit. Kami membantu merapikan brief, membuat visual yang sesuai karakter brand, memberi ruang revisi yang jelas, dan menawarkan harga bersaing. Hasil desain dibuat agar siap dipakai untuk promosi digital maupun cetak.",
+          "Kami menggabungkan kecepatan produksi modern dengan kurasi desainer berpengalaman sehingga hasilnya konsisten, profesional, dan efisien di budget UMKM.",
       },
     ],
     workflowSteps: [
       {
-        title: "Kuisioner Klien",
+        title: "Bedah Kebutuhan & Scope",
         description:
-          "Digitra mengirim daftar pertanyaan untuk menggali target, kebutuhan, referensi, dan prioritas bisnis.",
+          "Kami memetakan target bisnis, bottleneck operasional, atau brief proyek secara ringkas agar eksekusi langsung tepat sasaran.",
       },
       {
-        title: "Pengumpulan Materi",
+        title: "Eksekusi AI-Augmented Workflow",
         description:
-          "Klien menyiapkan logo, foto produk atau layanan, informasi kontak, dan bahan dasar yang diperlukan.",
+          "Talenta Digitra menggunakan AI coding agent, automation tools, dan pipeline produksi modern untuk mempercepat pengerjaan 2–3x lipat.",
       },
       {
-        title: "Argo Waktu Kerja",
+        title: "Kurasi & Audit Senior (Human-in-the-Loop)",
         description:
-          "Durasi pengerjaan dimulai sejak seluruh materi dasar diserahkan sepenuhnya kepada tim Digitra.",
+          "Tenaga ahli melakukan quality control ketat, pengecekan responsivitas, serta audit keamanan sebelum serah terima penuh ke klien.",
       },
     ],
     contactPage: {
       hero: {
-        eyebrow: "Contact Digitra",
-        title: "Ceritakan kebutuhan bisnis Anda berikutnya.",
+        eyebrow: "Konsultasi Digitra",
+        title: "Ceritakan kendala atau proyek digital bisnis Anda.",
         description:
-          "Ceritakan kebutuhan website, automation, atau desain visual. Digitra akan bantu merapikan brief menjadi scope kerja yang jelas dan mudah dieksekusi.",
-        primaryCta: "Hubungi Kami ",
+          "Butuh talenta IT AI-augmented, website cepat jadi, atau penempatan spesialis yang paham AI untuk efisiensi bisnis & sistem GAS aman? Diskusikan bersama kami secara gratis.",
+        primaryCta: "Chat via WhatsApp",
         secondaryCta: "Email Digitra",
-        topic: "konsultasi proyek digital",
+        topic: "konsultasi proyek atau penempatan spesialis AI Digitra",
       },
       brief: {
-        title: "Siapkan brief Anda",
+        title: "Siapkan info singkat (opsional)",
         description:
-          "Informasi ini akan mempercepat konsultasi dan membantu kami memberi rekomendasi paket yang pas.",
+          "Cukup kirim poin kasarnya via WhatsApp—tim kami akan bantu merapikan menjadi scope kerja dan estimasi biaya.",
         items: [
-          "Jenis layanan yang dibutuhkan",
-          "Target pengunjung atau klien",
-          "Referensi website atau visual",
-          "Materi yang sudah tersedia",
-          "Target waktu pengerjaan",
+          "Kebutuhan utama (Talent / Project Cepat / Spesialis Efisiensi AI)",
+          "Masalah operasional atau target bisnis saat ini",
+          "Referensi website, sistem, atau visual jika ada",
+          "Target waktu rilis yang diinginkan",
+          "Kisaran budget agar solusi kami paling pas",
         ],
       },
       topics: {
-        eyebrow: "Pilih Topik",
-        title: "Mulai dari layanan yang Anda butuhkan.",
+        eyebrow: "Pilih Fokus Diskusi",
+        title: "Mulai dari layanan yang paling Anda butuhkan.",
       },
       route: {
-        eyebrow: "Contact Route",
-        title: "Pilih channel yang paling cocok untuk brief Anda.",
+        eyebrow: "Jalur Kontak",
+        title: "Pilih channel yang paling nyaman untuk Anda.",
         cards: [
           {
             title: "WhatsApp",
-            action: "Buka WhatsApp",
-            topic: "kontak utama",
+            action: "Buka WhatsApp Sekarang",
+            topic: "konsultasi cepat",
             description:
-              "Respons cepat untuk diskusi kebutuhan, estimasi paket, dan pengiriman brief awal.",
+              "Respons cepat untuk diskusi kebutuhan bisnis, demo sistem GAS & otomasi AI, serta estimasi pengerjaan.",
           },
           {
             title: "Email",
             action: siteConfig.email,
             description:
-              "Cocok untuk mengirim dokumen, brief panjang, referensi visual, dan lampiran materi proyek.",
+              "Cocok untuk pengiriman dokumen SOP, brief detail, lampiran file, atau kebutuhan kerja sama perusahaan.",
           },
         ],
       },
     },
     faqs: [
       {
-        question: "Kapan durasi pengerjaan mulai dihitung?",
+        question: "Apa bedanya Digitra dengan agensi digital atau IT outsourcing tradisional?",
         answer:
-          "Durasi baru dihitung sejak seluruh materi dasar(seperti logo resolusi tinggi, foto produk/layanan, dan informasi detail kontak) dari klien sudah lengkap dan diterima tim Digitra.",
+          "Agensi tradisional biasanya butuh berminggu-minggu hanya untuk setup awal dan membebankan overhead tinggi. Di Digitra, setiap talenta bekerja dengan AI-augmented workflow sehingga fondasi teknis maupun aset kreatif selesai 2–3x lebih cepat—lalu dikurasi ketat oleh senior engineer (human-in-the-loop) agar hasilnya rapi, aman, dan bukan output AI mentah.",
       },
       {
-        question: "Apakah saya harus menyiapkan semua teks dalam bentuk copywriting , atau Digitra bisa membantu copywriting?",
+        question: "Apa maksud penempatan Spesialis Efisiensi AI di bisnis kami?",
         answer:
-          "Jika Anda memilih Paket Intermediate (Landing Page maupun Company Profile), tim kami akan menangani copywriting profesional. Anda cukup mengirimkan bullet points atau ide kasarnya, dan kami yang akan memolesnya menjadi bahasa bisnis yang elegan. Untuk Paket Starter, materi teks 100% disiapkan oleh klien",
+          "Kami menempatkan spesialis yang benar-benar paham AI langsung di operasional tim Anda—membedah kerja admin manual di WhatsApp, rekap stok/HPP, atau bottleneck harian—lalu merancang dan memasang solusi AI-oriented yang langsung menaikkan efisiensi kerja.",
       },
       {
-        question: "Bagaimana sistem revisi jika hasil desain ada yang kurang sesuai?",
+        question: "Bagaimana keamanan aplikasi GAS (Google Apps Script) versi Digitra?",
         answer:
-          "Kami menyediakan kuota revisi yang sangat transparan. Revisi Minor berlaku untuk perubahan warna, font, penggantian gambar, atau teks ringan. Sedangkan Revisi Mayor berlaku untuk perombakan struktur atau layout halaman. Jumlah kuota revisi (1x hingga 4x) menyesuaikan dengan paket yang Anda pilih.",
+          "Berbeda dengan skrip spreadsheet biasa, GAS versi keamanan tingkat tinggi dari Digitra menyimpan 100% database di Google Drive/Sheets milik Anda sendiri (zero third-party server leakage), menerapkan Role-Based Access Control (RBAC), pencatatan audit log, validasi server-side anti formula injection, serta isolasi token API di PropertiesService.",
       },
       {
-        question: "Apakah website yang dibuat akan terlihat rapi di HP (Responsive)?",
+        question: "Seberapa cepat pengerjaan proyek di Fast-Track Project Handling?",
         answer:
-          "Pasti. Seluruh website yang dikembangkan oleh Digitra dijamin 100% responsif dan dioptimalkan agar tampil sempurna, baik saat dibuka melalui smartphone, tablet, maupun desktop.",
+          "Landing page dan company profile selesai dalam 3–7 hari kerja setelah materi dasar siap. Untuk sistem web app atau otomasi operasional AI-oriented, umumnya rilis versi siap pakai dalam 5–14 hari kerja.",
       },
       {
-        question: "Apakah saya memiliki kendali atas source code website saya nanti?",
+        question: "Apakah source code dan kontrol sistem sepenuhnya menjadi milik klien?",
         answer:
-          "Tentu saja. Sebagai bentuk transparansi dan kepemilikan penuh aset digital Anda, seluruh source code final akan kami serahkan melalui Github atau file ZIP setelah proyek dinyatakan selesai sepenuhnya.",
+          "Ya, 100%. Untuk proyek web dan aplikasi custom, seluruh source code kami serahkan penuh melalui GitHub atau ZIP. Untuk sistem GAS & Google Workspace, seluruh skrip dan database berada langsung di akun bisnis Anda tanpa ketergantungan vendor.",
       },
     ],
   },
   en: {
     site: {
-      tagline: "Your Trusted Partner for Digital Evolution",
-      footerDescription:
-        "Websites, automation, and visual branding for businesses that want to look digitally ready.",
-      menuTitle: "Menu",
-      contactTitle: "Contact",
+      tagline:
+        "AI-Augmented IT Talent & Rapid Digital Execution for Growing Businesses",
+      footerSummary:
+        "Your digital execution & IT talent partner powered by AI-augmented workflows and senior human-in-the-loop curation — 2–3x faster delivery at MSME-friendly cost.",
+      availabilityBadge: "Consultation & AI Specialist Slots Open This Week",
+      navCta: "Free Consultation",
+      menuTitle: "Navigation",
+      contactTitle: "Direct Contact",
       contactDescription:
-        "Digitize your business. Consult with us about your automation needs, website, and brand identity.",
-      contactCta: "Start Free Consultation",
+        "Share your operational bottleneck or next digital goal. We will map the fastest, most cost-efficient execution plan.",
+      contactCta: "Chat on WhatsApp",
       copyright: "All rights reserved.",
     },
     theme: {
-      switchLabel: "Switch color mode",
+      switchLabel: "Color mode",
       dark: "Dark",
       light: "Light",
     },
     navLinks: [
       { href: "/", label: "Home" },
       { href: "/services", label: "Services" },
+      { href: "/services/gas", label: "GAS Security" },
       { href: "/contact", label: "Contact" },
     ],
     whatsapp: {
-      defaultTopic: "website consultation",
-      newBriefTopic: "new project brief",
-      startProjectLabel: "Start project on WhatsApp",
+      defaultTopic: "AI-augmented digital execution consultation",
+      newBriefTopic: "new project or AI efficiency brief",
+      startProjectLabel: "Start consultation on WhatsApp",
       chatUs: "Chat Us",
-      chatWhatsApp: "Contact Us",
+      chatWhatsApp: "Free Consultation",
       packageWebsite: "WhatsApp Website Package",
-      customGas: "Custom GAS",
+      customGas: "Custom High-Security GAS",
       askPackage: "Discuss Your Needs",
       consultViaWhatsApp: "Consult via WhatsApp",
       openWhatsApp: "Open WhatsApp",
     },
     serviceHighlights: [
       {
-        title: "GAS Web Business Application",
+        title: "AI-Augmented IT Outsourcing",
+        href: "/services#outsourcing",
+        eyebrow: "01 · Curated Talent",
+        summary:
+          "Developers, automation engineers, and AI creative producers equipped with coding agents and AI pipelines—delivering 2–3x faster without heavy agency overhead.",
+      },
+      {
+        title: "Fast-Track Project Handling",
+        href: "/services#company-profile",
+        eyebrow: "02 · Launch in Days",
+        summary:
+          "End-to-end delivery of conversion websites, web apps, and brand/video assets shipped in days or weeks instead of months.",
+      },
+      {
+        title: "Embedded AI Efficiency Specialist",
         href: "/services/gas",
-        eyebrow: "Automation",
+        eyebrow: "03 · AI-Oriented Ops",
         summary:
-          "Google Apps Script systems for dashboards, approvals, reporting, and recurring business workflows.",
-      },
-      {
-        title: "Company Profile & Landing Page",
-        href: "/services/company-profile-landing-page",
-        eyebrow: "Website",
-        summary:
-          "Professional pages that explain business value, build trust, and guide prospects toward a clear CTA.",
-      },
-      {
-        title: "Design",
-        href: "/services/designs",
-        eyebrow: "Brand Visual",
-        summary:
-          "Professional logo design, brochures, posters, and Instagram feed design with competitive pricing for consistent brand visuals.",
+          "An AI-fluent specialist embedded into your business to audit workflows, boost team efficiency, and build practical AI-oriented solutions.",
       },
     ],
     home: {
       hero: {
-        eyebrow: "Digital Transformation Studio",
-        titlePrefix: "Bringing Your Business Into",
-        titleAccent: "Digital Evolution",
+        badge: "AI-Augmented Talent · Senior Engineer QA",
+        titleStart: "Ship Systems, Web & Assets",
+        titleMuted: "3x Faster,",
+        titleEnd: "at Half the Cost.",
         description:
-          "Digitra designs websites, automation, and visual branding that make your business look more trustworthy and easier to explain.",
-        primaryCta: "Get Started",
-        secondaryCta: "View Services",
+          "Our developers, AI efficiency specialists, and creators combine daily AI workflow speed with senior human-in-the-loop curation—clean, secure, and ready for growing businesses.",
+        primaryCta: "Free Consultation",
+        secondaryCta: "Explore Services",
+        trustLine: "50+ Systems & Sites Live · Avg. 4–14 Day Delivery",
+      },
+      comparison: {
+        eyebrow: "Why Digitra",
+        title: "AI speed, backed by senior engineering judgment.",
+        description:
+          "Traditional agencies move slowly and charge steep retainers; raw AI without experienced oversight creates brittle code. Digitra delivers the best of both.",
+        traditionalTitle: "Traditional Agency / Outsourcer",
+        traditionalBadge: "Old Model",
+        digitraTitle: "Digitra AI-Augmented Talent",
+        digitraBadge: "New Standard",
+        rows: [
+          {
+            metric: "Delivery Speed",
+            traditional: "1–3 months of meetings and drawn-out handoffs",
+            digitra: "4–14 business days (2–3x faster turnaround)",
+          },
+          {
+            metric: "Cost Efficiency",
+            traditional: "Heavy agency overhead and rigid retainers",
+            digitra: "50–70% more efficient, tailored to MSME budgets",
+          },
+          {
+            metric: "Quality & Security",
+            traditional: "Rigid templates or unverified AI-generated bugs",
+            digitra: "Human-in-the-Loop QA + senior security audit",
+          },
+          {
+            metric: "Real Adoption",
+            traditional: "Files tossed over the fence with no ops fit",
+            digitra: "AI specialist works directly with your team until workflows run smoothly",
+          },
+        ],
+      },
+      pillars: {
+        eyebrow: "3 Core Pillars",
+        title: "One execution partner for software, automation, and digital assets.",
+        description:
+          "Choose the engagement model that fits your stage—dedicated AI-native talent, fast-track turnkey builds, or hands-on operational engineering.",
+        featured: {
+          tag: "Pillar 01 · Most Popular for Founders",
+          title: "AI-Augmented IT Outsourcing",
+          description:
+            "On-demand developers, automation engineers, and AI video/asset creators trained on coding agents and modern AI workflows.",
+          bullets: [
+            "Senior-level throughput at a fraction of traditional hiring costs",
+            "Native fluency with AI coding agents, automation & creative pipelines",
+            "Every deliverable curated and reviewed by senior engineers",
+          ],
+          cta: "Request Talent",
+        },
+        cards: [
+          {
+            tag: "Pillar 02 · Days, Not Months",
+            title: "Fast-Track Project Handling",
+            description:
+              "Turnkey company profiles, high-converting landing pages, web apps, and AI creative/video assets launched in days or weeks.",
+            examples: [
+              "Landing Pages & Company Profiles (3–7 days)",
+              "Custom Booking, Catalog & Internal Web Apps",
+              "Brand Visuals, Feeds & AI Video Production",
+            ],
+            href: "/services",
+            cta: "View Project Packages",
+          },
+          {
+            tag: "Pillar 03 · Embedded AI Specialist",
+            title: "Embedded AI Efficiency Specialist",
+            description:
+              "We place an AI-fluent specialist inside your workflow to uncover manual bottlenecks, boost operational efficiency, and implement AI-oriented solutions.",
+            examples: [
+              "Operational bottleneck audit & AI-oriented workflow design",
+              "Admin, WhatsApp Business, stock & auto-COGS automation",
+              "Google Workspace & High-Security GAS integration",
+            ],
+            href: "/services/gas",
+            cta: "Explore AI Efficiency & GAS",
+          },
+        ],
+        showcaseTitle: "Real systems & websites actively running for clients",
+        showcaseSubtitle:
+          "Click any preview to inspect the live interface and production detail.",
+      },
+      gasSecurity: {
+        eyebrow: "High-Security GAS Edition",
+        title: "Google Workspace automation with zero server bills and enterprise safeguards.",
+        description:
+          "Runs lightly on Google Apps Script with no monthly VPS costs, engineered with strict access control and payload validation for MSME security.",
+        ctaPrimary: "Consult High-Security GAS",
+        ctaSecondary: "GAS Architecture",
+        pillars: [
+          {
+            title: "Zero Third-Party Leakage",
+            badge: "100% Client Owned",
+            description:
+              "Your database stays inside your own Google Drive & Sheets, never on third-party servers.",
+          },
+          {
+            title: "RBAC & Audit Log",
+            badge: "Access Control",
+            description:
+              "Strict Owner, Admin, and Cashier permission layers backed by activity audit logs.",
+          },
+          {
+            title: "Server-Side Validation",
+            badge: "Tamper Proof",
+            description:
+              "Input sanitization and formula-injection guards protect stock and financial ledgers.",
+          },
+          {
+            title: "Encrypted Secret Isolation",
+            badge: "PropertiesService",
+            description:
+              "WhatsApp API keys and webhooks stay isolated server-side, never exposed to clients.",
+          },
+        ],
+      },
+      workflow: {
+        eyebrow: "How It Works (Human-in-the-Loop)",
+        title: "AI accelerates the build. Senior experts guard quality and security.",
+        description:
+          "Four clear stages from operational discovery to production handover.",
+        steps: [
+          {
+            step: "01",
+            title: "Scope & Bottleneck Mapping",
+            badge: "Day 1",
+            description:
+              "We translate your operational pain points or project brief into concrete deliverables, fixed timelines, and transparent pricing.",
+          },
+          {
+            step: "02",
+            title: "AI-Augmented Sprint Execution",
+            badge: "2–3x Faster",
+            description:
+              "Our talents deploy coding agents, automation pipelines, and AI creative workflows to build clean foundations rapidly.",
+          },
+          {
+            step: "03",
+            title: "Senior Human-in-the-Loop QA",
+            badge: "Quality & Security",
+            description:
+              "Senior engineers audit business logic, mobile/desktop responsiveness, and security safeguards before anything reaches you.",
+          },
+          {
+            step: "04",
+            title: "Production Handover & Support",
+            badge: "Ready to Use",
+            description:
+              "Live deployment with concise team guides, full source code or Google Workspace ownership, and post-launch support.",
+          },
+        ],
       },
       heroStats: [
-        { value: "5+", label: "Years Experience" },
-        { value: "50+", label: "Projects Delivered" },
-        { value: "100%", label: "On-Time Delivery" },
-        { value: "24/7", label: "VIP Support" },
+        { value: "3x", label: "Faster Execution" },
+        { value: "50+", label: "Systems & Sites Live" },
+        { value: "65%", label: "IT Cost Efficiency" },
+        { value: "100%", label: "Senior QA Curated" },
       ],
       process: {
-        eyebrow: "What We Do",
-        title: "Get a dedicated digital team at a fraction of the cost.",
+        eyebrow: "How We Work",
+        title: "Get an AI-speed digital team with senior engineering control.",
         description:
-          "We help brands and businesses grow through modern websites, business applications, and visual designs that not only look great, but also communicate your value clearly to clients.",
+          "We help growing businesses ship operational systems, websites, and digital assets faster at a fraction of traditional agency costs.",
         items: [
           {
             title: "Clear scope",
-            text: "Business needs are mapped first so pages, features, and revisions have a concrete direction.",
+            text: "Requirements are mapped upfront so deliverables, workflows, and timelines stay predictable.",
           },
           {
-            title: "Polished visuals",
-            text: "Layouts, colors, and copy are arranged so the brand feels modern while staying easy to read.",
+            title: "AI Speed + Expert Curation",
+            text: "AI accelerates daily implementation while senior engineers guarantee clean, secure output.",
           },
           {
-            title: "Ready to use",
-            text: "Websites and systems are built responsive, easy to share, and ready to become your main digital channel.",
+            title: "Ready for your team",
+            text: "Responsive, practical, and immediately usable across desktop and mobile.",
           },
         ],
       },
       serviceSection: {
         eyebrow: "Our Services",
-        title: "We can help you with the digital pieces that matter.",
+        title: "Digital execution built for speed, margin, and real adoption.",
         exploreCta: "Explore Service",
         chips: [
-          "Landing Page",
-          "Company Profile",
-          "GAS Automation",
-          "Logo Design",
-          "Social Media",
-          "SEO Basic",
-          "Copywriting",
+          "AI IT Outsourcing",
+          "Fast-Track Web & App",
+          "AI-Oriented Ops",
+          "High-Security GAS",
+          "WhatsApp Automation",
+          "Video & Brand Assets",
         ],
       },
       testimonials: {
-        eyebrow: "Testimonials",
-        title: "What our customers say",
+        eyebrow: "Client Stories",
+        title: "Proven in real daily MSME operations.",
         items: [
           {
             quote:
-              "The automated COGS feature genuinely saved my business. Now I can track real profit every day, and every stock movement for ingredients is recorded in great detail. Honestly, at such an affordable subscription price, this app exceeded expectations and really helps our coffee shop's daily operations.",
+              "The automated COGS feature genuinely saved my business. Now I can track real profit every day, and every ingredient stock movement is recorded in detail. At such an accessible cost, this exceeded our expectations.",
             name: "Fahmi Rizal",
             role: "Owner, Kala Kopi Kiosk",
           },
           {
             quote:
-              "This F&B management system makes the kitchen and cashier much more synchronized. We used to struggle calculating margins for each menu, but now stock deduction and ingredient costing are automatic. I did not expect that with such a low cost, our cafe could have an internal management system this powerful.",
+              "This F&B management system keeps the kitchen and cashier in sync. We used to struggle calculating menu margins, and now stock deduction and costing run automatically.",
             name: "Sarah Amalia",
             role: "Operations Manager, Tropis Eatery & Space",
           },
           {
             quote:
-              "First impression: seriously impressive! The company profile design feels exclusive and does not look like a generic template at all. The work was also super fast, only 4 days for a 4-page site with very detailed information. The price is very affordable for a website this good.",
+              "Seriously impressive! The company profile design feels exclusive and nothing like a generic template. Delivery took just 4 days for 4 detailed pages at a very sensible budget.",
             name: "Andry",
             role: "Founder, tanipremium.id",
           },
@@ -890,340 +1224,354 @@ export const siteCopy = {
       },
       faq: {
         eyebrow: "FAQ",
-        title: "Before we start",
-        cta: "Hubungi Kami ",
+        title: "Common questions from founders",
+        cta: "Ask Digitra on WhatsApp",
       },
       closing: {
-        title: "Clear words. Strong visuals. Better trust.",
+        eyebrow: "Get Started · Zero-Friction Consultation",
+        title: "Ready to ship your next system or project 3x faster?",
         description:
-          "A good website is not only modern-looking. It should explain who you are, what you sell, and why prospects should trust you within the first few seconds.",
-        cta: "Start with Digitra",
+          "Tell us about your website goals, admin/WhatsApp automation, High-Security GAS system, or AI-augmented talent needs. Initial consultation is 100% free.",
+        cta: "Free Consultation via WhatsApp",
+        secondaryCta: "Send Project Brief",
       },
       topics: {
-        getStarted: "starting a digital project",
-        faq: "discussing a website package",
-        closing: "starting a website project",
+        getStarted: "AI-augmented talent or project consultation",
+        faq: "discussing Digitra services for my business",
+        closing: "free MSME digital execution consultation",
       },
     },
     packageTabs: {
       landing: {
         label: "Landing Page",
         description:
-          "Perfect for promoting a single product, running ads, validating business ideas, or creating focused sales pages with strong conversion potential.",
+          "Ideal for promoting a flagship offer, running paid ads, validating ideas, or building a focused high-conversion sales page.",
       },
       company: {
         label: "Company Profile",
         description:
-          "A professional business website built to strengthen brand identity, showcase services, portfolios, and help potential customers trust your business faster.",
+          "A crisp, trustworthy multi-page business website built to present services, proof, and capture qualified leads.",
       },
     },
     landingPackages: [
       {
         name: "Starter",
-        price: "$26",
+        price: "Rp 450.000",
         label: "Landing Page",
         features: [
-          "Turnaround time: 3-6 days",
+          "3–5 business day turnaround",
           "4 minor revisions",
-          "2 major revision",
+          "2 major revisions",
           "Up to 4 sections",
-          "Basic SEO",
-          "Responsive design",
-          "Copywriting not included",
-          "Domain and hosting not included",
-          "Source code transfer via Github / ZIP",
-          "1-month maintenance"
+          "Basic technical SEO",
+          "Responsive mobile & laptop",
+          "Client-provided copy",
+          "Domain & hosting excluded",
+          "Full source code via GitHub / ZIP",
+          "1-month maintenance",
         ],
       },
       {
         name: "Intermediate",
-        price: "$57",
+        price: "Rp 950.000",
         label: "Best Value",
         featured: true,
         features: [
-          "3-4 day delivery with VIP service",
+          "3–4 day VIP turnaround",
+          "Priority support",
           "6 minor revisions",
           "2 major layout revisions",
-          "Maximum 7 sections",
-          "Copywriting included",
+          "Up to 7 sections",
           "Intermediate SEO",
-          "Light animation",
-          "Domain and hosting included (.com, .net, .online)",
-          "Source code transfer via Github / ZIP",
-          "2-month maintenance"
+          "Responsive mobile & laptop",
+          "Refined UI interactions",
+          "Conversion copywriting included",
+          "Domain & hosting included (.com, .net, .online)",
+          "Full source code via GitHub / ZIP",
+          "3-month maintenance",
         ],
       },
     ],
     companyProfilePackages: [
       {
         name: "Starter",
-        price: "$50",
+        price: "Rp 900.000",
         label: "Company Profile",
         features: [
-          "For MSMEs and new businesses",
-          "6 day delivery",
+          "For MSMEs and new ventures",
+          "6-day turnaround",
           "2 minor revisions",
-          "1 major layout revision",
+          "2 major layout revisions",
           "Up to 3 pages",
           "Client-provided text content",
           "Basic SEO",
-          "Responsive mobile and desktop",
-          "Source code transfer via Github / ZIP",
-          "Domain and hosting not included",
+          "Responsive mobile & desktop",
+          "Full source code via GitHub / ZIP",
+          "Domain & hosting excluded",
         ],
       },
       {
         name: "Intermediate",
-        price: "$91",
+        price: "Rp 1.700.000",
         label: "Best Value",
         featured: true,
         features: [
-          "For established and professional companies",
-          "4-7 day delivery with VIP and fast response",
+          "For growing & established companies",
+          "4–7 day VIP turnaround",
           "4 minor revisions",
           "2 major revisions",
           "Up to 5 pages",
           "Professional copywriting from bullet points",
-          "Light animation and modern UI",
-          "Professional SEO (Metadata & Technical)",
-          "Source code transfer via Github / ZIP",
-          "Domain and hosting not included",
+          "Refined UI & clean transitions",
+          "Technical & metadata SEO",
+          "Full source code via GitHub / ZIP",
+          "Domain & hosting excluded",
         ],
       },
     ],
     servicesPage: {
       hero: {
         eyebrow: "Digitra Services",
-        title: "Simple digital services for serious business growth.",
+        title: "Fast-track IT execution & operational systems for growing businesses.",
         description:
-          "Build the digital foundation of your business with the right services: a professional website to showcase your business, Google Apps Script automation to streamline internal operations, and a cohesive brand identity that makes your business appear more consistent, credible, and trustworthy.",
-        chips: ["Web", "Automation", "Design"],
+          "From AI-augmented IT talent outsourcing and rapid turnkey web/asset projects to embedding an AI-fluent specialist inside your business for efficiency and High-Security GAS systems.",
+        chips: ["AI Outsourcing", "Fast-Track Project", "AI Efficiency & GAS"],
+      },
+      outsourcing: {
+        eyebrow: "01 / AI-Augmented IT Outsourcing",
+        title: "Curated AI-native IT talent & creators, 2–3x more productive.",
+        description:
+          "Ideal for founders who need reliable daily execution (Full-Stack Developers, Automation Engineers, AI Video & Asset Creators) without heavy payroll or recruiting overhead—every output verified by senior engineers.",
+        highlights: [
+          "Full-Stack Engineers (Next.js, React, Node/Go/Python)",
+          "Automation & AI Workflow Engineers (WhatsApp, APIs, Vector DB)",
+          "AI Creative & Video Producers (Remotion, brand kits, feeds)",
+        ],
+        cta: "Discuss Talent Needs",
       },
       gas: {
-        eyebrow: "01 / GAS",
-        title: "Build a Cleaner, Automated, and Much More Affordable Business Operation System",
+        eyebrow: "02 / AI Efficiency Specialist & GAS Apps",
+        title: "AI-Oriented Solutions & High-Security Google Apps Script Systems",
         description:
-          "Digitra helps businesses build internal web apps with Google Apps Script to manage data tracking, approvals, reports, workflow automation, and daily operations - suitable for manual processes and teams that have started going digital.",
-        learnMore: "Learn more",
+          "Our AI-fluent specialists embed into your operations to boost team efficiency and ship AI-oriented workflows—backed by High-Security Google Apps Script with zero server fees, RBAC, and audit logs.",
+        learnMore: "Explore GAS Architecture",
         detail: {
-          eyebrow: "GAS Automation Detail",
-          title: "A custom operational system without enterprise software costs.",
+          eyebrow: "AI Efficiency & High-Security GAS",
+          title: "AI-oriented operational systems without enterprise software cost.",
           description:
-            "A GAS Web App can support tracking, approvals, dashboards, reporting, workflow automation, simple CRM, inventory, order tracking, and document automation in a practical internal system.",
-          imageLabel: "GAS dashboard image placeholder",
+            "Designed so your team gains an AI-savvy partner who simplifies daily work—admin automation, order tracking, COGS math, and POS under strict data security.",
+          imageLabel: "Digitra GAS operational dashboard",
           groups: [
             {
-              title: "What can be built",
+              title: "High-Security Architecture",
               items: [
-                "Dashboards from Google Sheets",
-                "Input forms and data validation",
-                "Layered approvals and notifications",
+                "100% client-owned Google Drive/Sheets data (Zero 3rd-party storage)",
+                "Role-Based Access Control (Owner, Admin, Cashier) + Audit Trail",
+                "Server-side sanitization & isolated secrets in PropertiesService",
               ],
             },
             {
-              title: "Workflow",
+              title: "AI-Oriented Ops Scope",
               items: [
-                "Needs mapping and data structure",
-                "Main flow prototype build",
-                "Testing with sample data",
+                "Admin recap & WhatsApp Business workflow automation",
+                "Real-time inventory, auto-COGS & internal POS dashboards",
+                "Layered approvals & automated PDF invoice generation",
               ],
             },
             {
-              title: "Initial output",
+              title: "Production Output",
               items: [
-                "Ready-to-use GAS system",
-                "Short usage documentation",
-                "Further development recommendations",
+                "Live GAS web app deployed inside client Google Workspace",
+                "Short team onboarding guide & operational SOP",
+                "Flexible iteration as your business scales",
               ],
             },
           ],
         },
       },
       website: {
-        eyebrow: "02 / Website",
-        title: "Company Profile & Landing Page",
+        eyebrow: "03 / Fast-Track Project Handling",
+        title: "Company Profile, Landing Page & Web Apps",
         description:
-          "Professional websites designed to help businesses build credibility, explain their services clearly, and convert visitors into customers. Whether you need a focused landing page for campaigns or a complete company profile website, Digitra creates responsive and conversion-oriented web experiences tailored to your business goals.",
-        learnMore: "Learn more",
-        topic: "Company Profile and Landing Page package",
+          "Conversion-oriented websites and web apps shipped in days, not months. AI workflows accelerate scaffolding while our designers and senior engineers polish responsiveness, speed, and messaging.",
+        learnMore: "View Website Details",
+        topic: "Fast-Track Website Company Profile and Landing Page package",
         detail: {
-          eyebrow: "Website Detail",
-          title: "A page structure for explaining the business and offer.",
+          eyebrow: "Website & Web App Details",
+          title: "Sharp page structure built to explain value and drive leads.",
           description:
-            "This framework is prepared to compare Landing Page and Company Profile needs. The image area can later hold hero mockups, service sections, portfolio, or responsive previews.",
-          imageLabel: "Website mockup image placeholder",
+            "Built on modern Next.js with zero cookie-cutter bloat. Ideal for company profiles, ad campaigns, product catalogs, and booking apps.",
+          imageLabel: "Digitra production website mockup",
           groups: [
             {
-              title: "Landing Page",
+              title: "Conversion Landing Page",
               items: [
-                "Focused on one offer or campaign",
-                "Copy is directed to one main CTA",
-                "Best for product validation or promotion",
+                "Focused around a single offer or paid campaign",
+                "Copy directed to high-intent WhatsApp / booking CTA",
+                "3–4 day turnaround with technical SEO",
               ],
             },
             {
-              title: "Company Profile",
+              title: "Company Profile & Web App",
               items: [
-                "More complete page structure",
-                "Explains profile, services, and trust",
-                "Best for businesses that need credibility",
-              ],
-            },
-            {
-              title: "Ready to expand",
-              items: [
-                "Sections can be added based on scope",
-                "Responsive layout from the start",
-                "Space for images, portfolio, and testimonials",
+                "Complete services, proof, and trust architecture",
+                "Clean across mobile and desktop viewports",
+                "Full source code transferred via GitHub / ZIP",
               ],
             },
           ],
         },
       },
       design: {
-        eyebrow: "03 / Design",
-        title: "Professional logo, brochure, and Instagram feed design.",
+        eyebrow: "04 / Brand Assets & Creative",
+        title: "Logo design, promotional materials, and consistent social feeds.",
         description:
-          "Digitra provides visual design services to help businesses look more professional, consistent, and ready for both online and offline promotion. From logos and promotional materials to social media feeds — every design is created to strengthen your brand identity and attract customers visually.",
+          "Modern creative pipelines curated by experienced designers to deliver logos, brochures, posters, and social feeds ready for digital campaigns and print.",
         detail: {
-          title: "Visual design shaped around your brand needs and budget.",
+          title: "Curated brand visuals built for growing business budgets.",
           description:
-            "Each design package is structured so businesses can get professional visuals without unnecessary cost. From business logos, promotional brochures, and campaign posters to professional Instagram feed design, Digitra keeps the brief, concept, revision, and final file process clear.",
+            "Clear briefs, relevant visual concepts, transparent revision rounds, and full commercial-ready final files.",
         },
       },
       workflow: {
-        eyebrow: "Workflow",
-        title: "Clean process, clear timeline.",
+        eyebrow: "Execution Workflow",
+        title: "Fast via AI, polished via senior engineering review.",
       },
       faq: {
         eyebrow: "FAQ",
         title: "Before we start",
       },
       recommendation: {
-        title: "Need a package recommendation?",
+        title: "Not sure which service or package fits best?",
         description:
-          "Send a short brief and we will help map your needs and estimate the work.",
-        cta: "Contact Digitra",
+          "Send a short brief or explain your bottleneck—we will recommend the fastest, most cost-effective route.",
+        cta: "Free Consultation",
       },
     },
     gasExamples: [
       {
-        title: "Food Business Management App",
+        title: "Food & Beverage Management App",
+        badge: "F&B + Auto COGS",
+        image: "/GAS/BusinessFnB-V2.png",
         description:
-          "A smart F&B business management system with real-time data synchronization, automatic COGS (HPP) calculations, inventory control, expense tracking, and integrated POS features — designed to help culinary businesses operate more efficiently while maintaining profitability and operational accuracy.",
+          "Real-time kitchen-cashier sync, automated COGS (HPP), ingredient stock control, and integrated POS on Google Workspace.",
         button: "Ask for details",
       },
       {
         title: "Premium Account Reseller App",
+        badge: "Reseller & Billing",
+        image: "/GAS/BusinessAppPremium-V2.png",
         description:
-          "A management system for premium account rental and reseller businesses, equipped with customer tracking, automatic rental due-date reminders, transaction management, and dynamic loyalty features to increase repeat orders and customer retention.",
+          "Customer tracking, automated renewal reminders, strict staff role permissions (RBAC), and accurate profit reporting.",
         button: "Ask for details",
       },
       {
-        title: "Shoe Laundry Business Management App",
+        title: "Shoe Laundry Management App",
+        badge: "8-Stage Tracker",
+        image: "/GAS/BusinessShoeLaundry.png",
         description:
-          "A shoe laundry management system with POS for fast order input, 8-stage status tracking, deadline calendar, flexible payments, invoice and customer tracking links, plus profit analytics reports. Built so incoming orders, work progress, payments, and completed jobs can be monitored in a cleaner and more professional flow.",
+          "Fast POS entry, 8-stage status tracker, deadline calendar, customer invoice links, and full activity audit logs.",
         button: "Ask for details",
       },
     ],
     gasProblems: {
-      eyebrow: "Operational Problems",
-      title: "When operations become hard to monitor manually.",
+      eyebrow: "Operational Bottlenecks",
+      title: "When manual tracking starts leaking profit.",
       description:
-        "When orders, stock, approvals, reports, and daily coordination start living in too many places, the business needs a cleaner system without jumping straight to enterprise software.",
+        "Orders scattered across WhatsApp chats, out-of-sync stock, guessed COGS margins, and unprotected spreadsheets anyone can accidentally overwrite.",
       items: [
         {
           title: "Scattered Data",
           description:
-            "Important information is spread across paper notes, WhatsApp, Excel, spreadsheets, or separate files.",
+            "Critical records sit across paper notes, chat threads, and multiple files with no single source of truth.",
         },
         {
-          title: "Manual Tracking",
+          title: "Unprotected Spreadsheets",
           description:
-            "Work status, orders, stock, or internal requests still need to be checked one by one.",
+            "Staff editing raw sheet cells directly with no role restrictions (RBAC) or change audit trail.",
         },
         {
-          title: "Repetitive Work",
+          title: "Time-Consuming Recaps",
           description:
-            "Data recaps, follow-ups, document creation, and routine reports take up team time every day.",
+            "Admins waste hours copying invoices, checking order stages manually, and compiling daily reports.",
         },
         {
-          title: "Hard to See the Big Picture",
+          title: "Blind Spots on Profit",
           description:
-            "Owners and teams struggle to read performance, bottlenecks, and priorities because the data is not yet visible in a simple dashboard.",
+            "Owners cannot quickly see net margin, ingredient waste, or operational bottlenecks in real time.",
         },
       ],
     },
     gasAudience: {
       eyebrow: "Best Fit",
-      title: "For businesses that want cleaner operations.",
+      title: "Secure internal systems for growing teams.",
       description:
-        "GAS Web App is suitable for MSMEs, growing businesses, individuals, freelancers, owners, admins, and internal teams that want to turn daily processes into clearer workflows.",
+        "Embedded AI Efficiency & High-Security GAS fits MSMEs, F&B outlets, laundry/retail services, distributors, and operations teams seeking efficiency without steep SaaS fees.",
       note:
-        "You do not need to build a large system immediately. You can start from the single most important process first.",
+        "You do not need a giant ERP overnight. Our AI specialist tackles your single highest-impact bottleneck first.",
       items: [
         {
-          title: "Manual businesses",
+          title: "Manual / paper workflows",
           description:
-            "Useful for operations that still rely on paper notes, notebooks, or verbal coordination.",
+            "Smooth transition from paper receipts to a clean internal web app your cashier and admin love using.",
         },
         {
-          title: "WhatsApp-based teams",
+          title: "WhatsApp-heavy teams",
           description:
-            "Helps organize requests, reminders, status tracking, and recaps that used to be scattered in chat.",
+            "Structure incoming orders, reminders, approvals, and automated notifications cleanly.",
         },
         {
-          title: "Excel or spreadsheet users",
+          title: "Excel / Sheets teams",
           description:
-            "Turn existing data into forms, dashboards, approvals, and reports that are easier to use.",
+            "Upgrade raw spreadsheets into validated web interfaces with role access and tamper-proof logic.",
         },
         {
-          title: "Owners, admins, and freelancers",
+          title: "Owners demanding data ownership",
           description:
-            "Build a lightweight internal system for simple CRM, inventory, order tracking, reporting, or document automation.",
+            "Data stays 100% in your company Google Drive—zero vendor lock-in or recurring VPS bills.",
         },
       ],
     },
     gasBenefits: [
       {
-        title: "No Extra Server",
+        title: "Zero Server Overhead",
         subtitle:
-          "Start building a business app without renting or managing your own server.",
+          "Runs natively on Google Cloud / Workspace infrastructure with no monthly VPS or database hosting bills.",
       },
       {
-        title: "More Cost Efficient",
+        title: "100% Client Data Ownership",
         subtitle:
-          "A more affordable custom solution because it is built directly on top of the Google Workspace ecosystem.",
+          "All Sheets databases and Drive files remain inside your own business account with zero lock-in.",
       },
       {
-        title: "Your Data Stays With You",
+        title: "RBAC & Audit Trail",
         subtitle:
-          "The database uses Google Sheets, so your data stays transparent, easy to check, and manageable by your own team.",
+          "Role separation across Owner, Manager, Admin, and Cashier backed by activity logs.",
       },
       {
-        title: "Easy for Teams to Adopt",
+        title: "Server-Side Validation",
         subtitle:
-          "The system flow is designed around how the team already works, whether the process was manual, WhatsApp-based, Excel-based, or spreadsheet-based.",
+          "Payload sanitization and formula-injection protection safeguard transaction and stock integrity.",
+      },
+      {
+        title: "Encrypted Secret Isolation",
+        subtitle:
+          "WhatsApp API keys and webhooks stay isolated in PropertiesService, never leaked to client HTML.",
       },
       {
         title: "Connected to Google Workspace",
         subtitle:
-          "Integrate workflows with Sheets, Gmail, Drive, Forms, Docs, and Calendar in one organized system.",
+          "Native sync with Gmail, Drive, Docs invoices, Calendar deadlines, and WhatsApp alerts.",
       },
       {
-        title: "More Automated Workflow",
+        title: "Crafted by AI Specialists",
         subtitle:
-          "Reduce manual work such as data recap, approvals, reports, reminders, and recurring notifications.",
+          "Workflows match how your staff already operates so adoption happens on day one.",
       },
       {
-        title: "Built Around Your Business Flow",
+        title: "Superior ROI for MSMEs",
         subtitle:
-          "The system is designed around your workflow so it stays relevant, practical, and easy to use.",
-      },
-      {
-        title: "Great for Internal Systems",
-        subtitle:
-          "Ideal for MVPs, operational dashboards, approval systems, simple POS, inventory, and internal business tools.",
+          "Lightweight ERP capabilities at a practical one-time build investment.",
       },
     ],
     gasShowcases: [
@@ -1265,23 +1613,23 @@ export const siteCopy = {
       {
         title: "Logo Design",
         packages: [
-          "Starter - Rp 200K, ideal for new business logos, 3 logo concepts, all file formats, and 3 revisions",
-          "Top - Rp 400K, balanced package with 4 logo concepts, all file formats, 4 revisions, and 3D mockup",
-          "Premium - Rp 750K, for brands that need a more mature output, 5 logo concepts, VIP support, all file formats, flexible revisions, and 3D mockup",
+          "Starter - Rp 200K, ideal for new business logos, 3 concepts, all formats, and 3 revisions",
+          "Top - Rp 400K, balanced choice with 4 concepts, all formats, 4 revisions, and 3D mockup",
+          "Premium - Rp 750K, 5 concepts, VIP support, all formats, flexible revisions, and 3D mockup",
         ],
       },
       {
         title: "Brochure / Poster",
         packages: [
-          "Easy - Rp 25K, 2 brochure or promotional poster designs, all file formats, and 2 revisions",
-          "Medium - Rp 50K, 3 designs, all file formats, 2 revisions, and 3D mockup for stronger presentation",
-          "Hard - Rp 75K, 3 premium designs, VIP support, all file formats, 3 revisions, and 3D mockup",
+          "Easy - Rp 25K, 2 promotional designs, all formats, and 2 revisions",
+          "Medium - Rp 50K, 3 designs, all formats, 2 revisions, and 3D mockup",
+          "Hard - Rp 75K, 3 premium designs, VIP support, all formats, 3 revisions, and 3D mockup",
         ],
       },
       {
         title: "Social Media Feeds",
         packages: [
-          "Social media feed packages are custom-built based on content volume, visual direction, campaign target, and CTA copywriting needs. Chat first so the scope and estimate fit better.",
+          "Custom feed packages tailored to your content volume, brand direction, and campaign CTA goals.",
         ],
       },
     ],
@@ -1293,7 +1641,7 @@ export const siteCopy = {
           eyebrow: "Logo",
           title: "Logo Design",
           description:
-            "Professional logo creation for businesses and brands that need a strong, memorable, and polished visual identity ready for commercial use.",
+            "Clean, memorable commercial brand logos tailored for growing businesses.",
           topic: "Logo Design package",
           tiers: [
             {
@@ -1305,7 +1653,7 @@ export const siteCopy = {
             {
               name: "Top",
               price: "Rp 400K",
-              note: "A balanced package for brands that want a cleaner look",
+              note: "Balanced package for a sharper brand identity",
               featured: true,
               features: [
                 "4 logo concepts",
@@ -1317,7 +1665,7 @@ export const siteCopy = {
             {
               name: "Premium",
               price: "Rp 750K",
-              note: "For brands that need deeper visual exploration",
+              note: "Deeper visual exploration & priority care",
               features: [
                 "5 logo concepts",
                 "VIP support",
@@ -1332,26 +1680,26 @@ export const siteCopy = {
           eyebrow: "Print & Promo",
           title: "Brochure / Poster",
           description:
-            "Promotional designs for menus, brochures, posters, campaigns, and business materials designed to communicate information clearly while maintaining a professional appearance.",
+            "Promotional menus, brochures, posters, and campaign flyers built for clarity.",
           topic: "Brochure or Poster package",
           tiers: [
             {
               name: "Easy",
               price: "Rp 25K",
-              note: "For simple promotional design needs",
+              note: "For lightweight promotional needs",
               features: ["2 designs", "All file formats", "2 revisions"],
             },
             {
               name: "Medium",
               price: "Rp 50K",
-              note: "For promotional materials with more complete visual needs",
+              note: "More complete visual presentation",
               featured: true,
               features: ["3 designs", "All file formats", "2 revisions", "3D mockup"],
             },
             {
               name: "Hard",
               price: "Rp 75K",
-              note: "For premium promotional design with extra support",
+              note: "Premium promo designs with extra support",
               features: [
                 "3 premium designs",
                 "VIP support",
@@ -1364,18 +1712,18 @@ export const siteCopy = {
         },
       ],
       feeds: {
-        eyebrow: "Social Media Feeds",
-        title: "Custom feed packages built around your content goals.",
+        eyebrow: "Social Media Feeds & AI Creative",
+        title: "Custom feed packages built around your campaign goals.",
         description:
-          "Instagram and social media feed designs tailored to align with your brand identity, boost engagement, and make your business’s digital presence look more professional.",
+          "Curated social media feeds and campaign assets aligned with your brand identity and ready to publish.",
         topic: "custom social media feed package with CTA copywriting",
-        cta: "Discuss your feed requirements Feed",
+        cta: "Discuss Content Needs",
         detailHref: "/services/socmed",
         detailLabel: "See Feed Details",
         highlights: [
           "Flexible content volume",
-          "Brand visual direction",
-          "CTA copywriting",
+          "Consistent brand direction",
+          "Conversion CTA copy",
           "Ready-to-upload files",
         ],
       },
@@ -1384,117 +1732,117 @@ export const siteCopy = {
       {
         question: "How much does logo design cost at Digitra?",
         answer:
-          "Digitra logo design pricing starts from Rp 200.000 for the Starter package. It includes multiple concept options, ready-to-use files, and revisions. For brands that need a more premium look, Top and Premium packages include more concepts, 3D mockup, and more intensive support while keeping the scope and cost competitive.",
+          "Digitra logo design starts at Rp 200.000 for Starter, including multiple concepts, commercial file formats, and revisions.",
       },
       {
-        question: "Does Digitra offer professional Instagram feed design services?",
+        question: "Does Digitra design Instagram feeds?",
         answer:
-          "Yes. Digitra offers professional Instagram feed design services for businesses that want a cleaner, more consistent, and recognizable social media presence. Designs can follow your brand colors, content style, target audience, and campaign needs so your feed supports business communication, not just decoration.",
+          "Yes, we design cohesive Instagram feeds tailored to your brand palette, audience, and campaign CTAs.",
       },
       {
-        question: "How long does brochure or poster design take?",
+        question: "How fast are brochures or posters delivered?",
         answer:
-          "The timeline for brochure or poster design depends on the number of designs, brief completeness, and revision level. Once materials such as copy, logo, product photos, and visual references are complete, Digitra can set a clear timeline so the process stays efficient and the result remains professional.",
+          "Standard promotional assets ship within 1–3 business days once your brief and product photos are ready.",
       },
       {
-        question: "What final files will I receive from Digitra design services?",
+        question: "Which final files do I receive?",
         answer:
-          "Digitra prepares final files based on how the design will be used, such as social media upload, brochure printing, presentation, or brand assets. For logo packages, clients can receive the file formats needed for websites, banners, packaging, business cards, and other promotional materials.",
+          "Upload-ready social formats, print-ready high-resolution files, plus full source vector formats for logo packages.",
       },
       {
-        question: "Why choose Digitra for logo, brochure, and social media design?",
+        question: "Why choose Digitra for creative assets?",
         answer:
-          "Digitra is a strong fit for businesses that want professional design without a complicated process. We help clarify the brief, create visuals that match the brand character, provide clear revision space, and offer competitive pricing. The final designs are prepared for both digital and printed promotions.",
+          "We combine modern production velocity with experienced design curation—clean, reliable, and priced for growing businesses.",
       },
     ],
     workflowSteps: [
       {
-        title: "Client Questionnaire",
+        title: "Scope & Bottleneck Audit",
         description:
-          "Digitra sends a list of questions to explore targets, needs, references, and business priorities.",
+          "We map your business goals, operational bottlenecks, or project brief into clear deliverables.",
       },
       {
-        title: "Material Collection",
+        title: "AI-Augmented Execution",
         description:
-          "The client prepares logos, product or service photos, contact information, and the basic assets needed.",
+          "Digitra talents use AI coding agents, automation tools, and modern production workflows for 2–3x speed.",
       },
       {
-        title: "Work Timer",
+        title: "Senior Human-in-the-Loop QA",
         description:
-          "The delivery timeline starts once all basic materials have been fully handed over to the Digitra team.",
+          "Senior experts audit quality, mobile/desktop responsiveness, and security before full handover.",
       },
     ],
     contactPage: {
       hero: {
-        eyebrow: "Contact Digitra",
+        eyebrow: "Consult Digitra",
         title: "Tell us what your business needs next.",
         description:
-          "Tell us about your website, automation, or visual design needs. Digitra will help turn the brief into a clear and executable scope of work.",
-        primaryCta: "Hubungi Kami ",
+          "Looking for AI-augmented IT talent, fast-track websites/apps, or an embedded AI specialist to boost efficiency with High-Security GAS? Start with a free consultation.",
+        primaryCta: "Chat on WhatsApp",
         secondaryCta: "Email Digitra",
-        topic: "digital project consultation",
+        topic: "Digitra project or AI efficiency consultation",
       },
       brief: {
-        title: "Prepare your brief",
+        title: "Quick brief checklist (optional)",
         description:
-          "This information will speed up the consultation and help us recommend the right package.",
+          "Bullet points on WhatsApp are enough—we will help structure the scope and estimate.",
         items: [
-          "Type of service needed",
-          "Target visitors or prospective clients",
-          "Website or visual references",
-          "Materials already available",
-          "Target delivery timeline",
+          "Primary need (Talent / Fast-Track Project / AI Efficiency Specialist)",
+          "Current operational bottleneck or business target",
+          "Website, system, or visual references if any",
+          "Desired launch timeline",
+          "Target budget range",
         ],
       },
       topics: {
-        eyebrow: "Choose Topic",
+        eyebrow: "Choose Focus",
         title: "Start from the service you need.",
       },
       route: {
-        eyebrow: "Contact Route",
+        eyebrow: "Contact Channels",
         title: "Pick the channel that fits your brief.",
         cards: [
           {
             title: "WhatsApp",
-            action: "Open WhatsApp",
-            topic: "main contact",
+            action: "Open WhatsApp Now",
+            topic: "quick consultation",
             description:
-              "Fast response for discussing needs, package estimates, and sending the initial brief.",
+              "Fastest channel to discuss needs, preview GAS & AI workflow demos, and get clear estimates.",
           },
           {
             title: "Email",
             action: siteConfig.email,
             description:
-              "Best for sending documents, long briefs, visual references, and project material attachments.",
+              "Ideal for sending SOP documents, long briefs, attachments, or formal company proposals.",
           },
         ],
       },
     },
     faqs: [
       {
-        question: "When does the project timeline begin?",
+        question: "How is Digitra different from traditional digital agencies or outsourcers?",
         answer:
-          "The timeline begins once all the necessary materials (such as high-resolution logos, product/service photos, and detailed contact information) from the client have been provided and received by the Digitra team.",
+          "Traditional agencies move slowly and carry high overhead. Every Digitra talent uses AI-augmented workflows to ship foundations 2–3x faster—while senior engineers curate and audit every output (human-in-the-loop) so it is clean, secure, and never raw AI slop.",
       },
       {
-        question: "Do I have to prepare all the text in copywriting form, or can Digitra help with copywriting?",
+        question: "What does Embedded AI Efficiency Specialist mean?",
         answer:
-          "If you choose the Intermediate Package (Landing Page or Company Profile), our team will handle the professional copywriting. All you need to do is send us bullet points or rough ideas, and we’ll polish them into elegant business language. For the Starter Package, the text content is 100% prepared by the client.",
+          "We place an AI-fluent specialist directly alongside your team to inspect manual bottlenecks—WhatsApp recaps, stock/COGS math, or daily admin—and implement practical AI-oriented solutions that immediately raise efficiency.",
       },
       {
-        question: "What is the revision process if the design doesn’t quite meet your expectations?",
+        question: "How secure is Digitra's High-Security GAS edition?",
         answer:
-          "We offer a very transparent revision policy. Minor revisions apply to changes in color, font, image replacement, or minor text adjustments. Major revisions, on the other hand, apply to significant changes to the page structure or layout. The number of revisions (1 to 4) depends on the package you choose.",
+          "Unlike casual spreadsheet scripts, our High-Security GAS keeps 100% of your data inside your Google Drive/Sheets (zero third-party server leakage), enforces Role-Based Access Control (RBAC), records audit logs, validates inputs server-side against formula injection, and isolates API tokens inside PropertiesService.",
       },
       {
-        question: "Will the website look good on mobile devices (be responsive)?",
+        question: "How fast are Fast-Track projects delivered?",
         answer:
-          "Absolutely. All websites developed by Digitra are guaranteed to be 100% responsive and optimized to display perfectly on smartphones, tablets, and desktops",
+          "Landing pages and company profiles typically launch in 3–7 business days after materials are ready. Custom web apps or AI-oriented operational automations usually ship in 5–14 business days.",
       },
       {
-        question: "Will I have control over the source code for my website?",
+        question: "Do I own 100% of the source code and data?",
         answer:
-          "Of course. To ensure transparency and full ownership of your digital assets, we will provide you with the complete source code via GitHub or a ZIP file once the project is fully completed.",
+          "Yes. Web and custom app projects deliver complete source code via GitHub or ZIP. GAS & Google Workspace automations live directly inside your own business account with zero vendor lock-in.",
       },
     ],
   },

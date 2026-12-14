@@ -1,11 +1,11 @@
 "use client";
 
+import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import { whatsappLink } from "../lib/site";
 import { CtaPanel } from "./cta-panel";
 import { DesignPackageCards } from "./design-package-cards";
 import { useLanguage } from "./language-provider";
-import { PageDecor } from "./page-decor";
 import { WhatsAppCta } from "./whatsapp-cta";
 
 export function DesignServiceContent() {
@@ -17,12 +17,10 @@ export function DesignServiceContent() {
   const labels =
     language === "id"
       ? {
-          back: "Kembali ke Services",
+          back: "Kembali ke Layanan",
           overview: "Ringkasan layanan",
           packageTitle: "Paket desain Digitra",
           packageEyebrow: "Harga & Layanan",
-          faqEyebrow: "FAQ Desain",
-          learnMore: "Pelajari Lebih Lanjut",
           ctaEyebrow: "Brand Visual",
           ctaTitle: "Butuh desain yang terlihat profesional dan siap dipakai?",
           ctaDescription:
@@ -34,8 +32,6 @@ export function DesignServiceContent() {
           overview: "Service overview",
           packageTitle: "Digitra design packages",
           packageEyebrow: "Pricing & Services",
-          faqEyebrow: "Design FAQ",
-          learnMore: "Learn more",
           ctaEyebrow: "Brand Visual",
           ctaTitle: "Need professional designs that are ready to use?",
           ctaDescription:
@@ -57,43 +53,43 @@ export function DesignServiceContent() {
   };
 
   return (
-    <main className="page-transition flex-1 bg-surface text-surface-foreground">
+    <main className="flex-1 bg-surface text-foreground">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <section className="relative overflow-hidden px-5 py-12 sm:px-8 sm:py-10 lg:px-10 lg:py-16">
-        <PageDecor tone="services" />
-        <div className="relative mx-auto max-w-7xl">
+      <section className="border-b border-slate-200/80 bg-[radial-gradient(ellipse_75%_45%_at_50%_0%,rgba(37,99,235,0.06),transparent)] px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
+        <div className="mx-auto max-w-6xl">
           <Link
-            className="inline-flex h-10 items-center rounded-full border border-border bg-card px-4 text-sm font-semibold text-muted transition hover:border-accent hover:text-accent"
+            className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3.5 text-xs font-semibold text-slate-700 transition hover:bg-slate-50"
             href="/services"
           >
-            {labels.back}
+            <ArrowLeft className="h-3.5 w-3.5" />
+            <span>{labels.back}</span>
           </Link>
 
-          <div className="mt-8 grid gap-8 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
+          <div className="mt-7 grid gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
             <div>
-              <p className="text-base font-semibold text-accent">
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent">
                 {service.eyebrow}
               </p>
-              <h1 className="mt-4 text-5xl font-semibold leading-[0.96] tracking-normal sm:text-7xl">
+              <h1 className="mt-4 text-4xl font-semibold leading-[1.08] tracking-tight text-slate-950 sm:text-5xl">
                 {service.title}
               </h1>
-              <p className="mt-6 max-w-2xl text-base leading-8 text-muted">
+              <p className="mt-5 max-w-2xl text-base leading-7 text-slate-600">
                 {service.description}
               </p>
             </div>
 
-            <div className="rounded-lg border border-border bg-card p-6 sm:p-8">
-              <p className="text-sm font-semibold text-accent">
+            <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs sm:p-7">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">
                 {labels.overview}
               </p>
-              <h2 className="mt-3 text-3xl font-semibold leading-tight">
+              <h2 className="mt-3 text-2xl font-semibold leading-tight text-slate-950">
                 {detail.title}
               </h2>
-              <p className="mt-5 text-sm leading-7 text-muted">
+              <p className="mt-3 text-sm leading-7 text-slate-600">
                 {detail.description}
               </p>
             </div>
@@ -101,14 +97,13 @@ export function DesignServiceContent() {
         </div>
       </section>
 
-      <section className="relative overflow-hidden px-5 py-12 sm:px-8 sm:py-14 lg:px-10 lg:py-24">
-        <PageDecor align="right" tone="process" />
-        <div className="relative mx-auto max-w-7xl">
-          <div className="max-w-3xl">
-            <p className="text-sm font-semibold uppercase tracking-widest text-accent">
+      <section className="bg-surface-subtle px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
+        <div className="mx-auto max-w-6xl">
+          <div className="max-w-2xl">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent">
               {labels.packageEyebrow}
             </p>
-            <h2 className="mt-3 text-4xl font-semibold leading-tight sm:text-5xl">
+            <h2 className="mt-3 text-3xl font-semibold leading-tight text-slate-950 sm:text-4xl">
               {labels.packageTitle}
             </h2>
           </div>
@@ -119,7 +114,7 @@ export function DesignServiceContent() {
         </div>
       </section>
 
-      <section className="px-5 pb-16 sm:px-8 sm:pb-20 lg:px-10 lg:pb-28">
+      <section className="bg-white px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
         <CtaPanel
           action={
             <WhatsAppCta href={whatsappLink(service.title, language)}>

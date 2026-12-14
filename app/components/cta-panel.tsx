@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 
 type CtaPanelProps = {
   action: ReactNode;
+  secondaryAction?: ReactNode;
   className?: string;
   description: ReactNode;
   eyebrow?: ReactNode;
@@ -10,6 +11,7 @@ type CtaPanelProps = {
 
 export function CtaPanel({
   action,
+  secondaryAction,
   className = "",
   description,
   eyebrow,
@@ -17,26 +19,26 @@ export function CtaPanel({
 }: CtaPanelProps) {
   return (
     <div
-      className={`relative mx-auto max-w-7xl overflow-hidden rounded-2xl border border-accent/25 bg-card p-8 text-card-foreground sm:p-10 md:flex md:items-center md:justify-between md:gap-8 ${className}`}
+      className={`mx-auto max-w-6xl rounded-2xl border border-slate-200 bg-surface-subtle p-7 sm:p-10 md:flex md:items-center md:justify-between md:gap-10 ${className}`}
     >
-      <span className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-accent/5" />
-      <span className="pointer-events-none absolute -bottom-20 left-1/3 h-40 w-40 rounded-full bg-accent/[0.04]" />
-
-      <div className="relative mb-6 md:mb-0">
+      <div className="mb-6 max-w-xl md:mb-0">
         {eyebrow ? (
-          <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-accent">
+          <p className="mb-2.5 text-xs font-semibold uppercase tracking-[0.16em] text-accent">
             {eyebrow}
           </p>
         ) : null}
-        <h2 className="text-2xl font-semibold leading-snug sm:text-3xl">
+        <h2 className="text-2xl font-semibold leading-tight text-slate-950 sm:text-3xl">
           {title}
         </h2>
-        <p className="mt-3 max-w-lg text-sm leading-7 text-muted">
+        <p className="mt-3 text-sm leading-7 text-slate-600 sm:text-base">
           {description}
         </p>
       </div>
 
-      <div className="relative shrink-0">{action}</div>
+      <div className="flex shrink-0 flex-col gap-3 sm:flex-row md:items-center">
+        {action}
+        {secondaryAction}
+      </div>
     </div>
   );
 }

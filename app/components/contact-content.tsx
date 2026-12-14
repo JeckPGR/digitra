@@ -1,8 +1,8 @@
 "use client";
 
+import { Mail } from "lucide-react";
 import { siteConfig, whatsappLink } from "../lib/site";
 import { useLanguage } from "./language-provider";
-import { PageDecor } from "./page-decor";
 import { WhatsAppCta, WhatsAppIcon } from "./whatsapp-cta";
 
 export function ContactContent() {
@@ -10,50 +10,56 @@ export function ContactContent() {
   const { contactPage, serviceHighlights, whatsapp } = copy;
 
   return (
-    <main className="page-transition flex-1 bg-surface text-surface-foreground">
-      <section className="relative overflow-hidden px-5 py-12 sm:px-8 sm:py-14 lg:px-10 lg:py-16">
-        <PageDecor tone="contact" />
-        <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[1fr_0.9fr] lg:items-center">
+    <main className="flex-1 bg-surface text-foreground">
+      <section className="border-b border-slate-200/80 bg-[radial-gradient(ellipse_75%_45%_at_50%_0%,rgba(37,99,235,0.06),transparent)] px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+        <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
           <div>
-            <p className="text-base font-semibold text-accent">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent">
               {contactPage.hero.eyebrow}
             </p>
-            <h1 className="mt-6 text-5xl font-semibold leading-[0.96] tracking-normal sm:text-7xl">
+            <h1 className="mt-4 text-4xl font-semibold leading-[1.08] tracking-tight text-slate-950 sm:text-5xl">
               {contactPage.hero.title}
             </h1>
-            <p className="mt-6 max-w-2xl text-base leading-8 text-muted">
+            <p className="mt-5 max-w-xl text-base leading-7 text-slate-600">
               {contactPage.hero.description}
             </p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <WhatsAppCta
                 href={whatsappLink(contactPage.hero.topic, language)}
+                tone="primary"
               >
-                {contactPage.hero.primaryCta}
+                <WhatsAppIcon className="h-4 w-4 shrink-0" />
+                <span>{contactPage.hero.primaryCta}</span>
               </WhatsAppCta>
               <a
-                className="inline-flex h-12 items-center justify-center rounded-full border border-accent bg-card px-7 text-sm font-semibold text-accent! transition hover:bg-accent! hover:text-white!"
+                className="inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-5 text-sm font-semibold text-slate-800 shadow-xs transition hover:bg-slate-50"
                 href={`mailto:${siteConfig.email}`}
               >
-                {contactPage.hero.secondaryCta}
+                <Mail className="h-4 w-4 text-slate-500" />
+                <span>{contactPage.hero.secondaryCta}</span>
               </a>
             </div>
           </div>
 
-          <aside className="rounded-lg border border-border bg-card p-6">
-            <p className="text-2xl font-semibold">{contactPage.brief.title}</p>
-            <p className="mt-3 text-sm leading-7 text-muted">
+          <aside className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs sm:p-7">
+            <p className="text-xl font-semibold text-slate-950">
+              {contactPage.brief.title}
+            </p>
+            <p className="mt-2 text-sm leading-6 text-slate-600">
               {contactPage.brief.description}
             </p>
-            <div className="mt-6 grid gap-3 text-sm">
+            <div className="mt-5 grid gap-2.5 text-sm">
               {contactPage.brief.items.map((item, index) => (
                 <div
-                  className="flex items-center gap-3 rounded-lg border border-border bg-surface p-4"
+                  className="flex items-center gap-3 rounded-xl border border-slate-200/80 bg-surface-subtle p-3.5"
                   key={item}
                 >
-                  <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-accent text-xs font-semibold text-accent-foreground">
+                  <span className="grid h-7 w-7 shrink-0 place-items-center rounded-lg bg-accent font-mono text-xs font-semibold text-white">
                     {index + 1}
                   </span>
-                  <span className="text-muted">{item}</span>
+                  <span className="text-xs leading-5 text-slate-700 sm:text-sm">
+                    {item}
+                  </span>
                 </div>
               ))}
             </div>
@@ -61,38 +67,38 @@ export function ContactContent() {
         </div>
       </section>
 
-      <section className="relative overflow-hidden bg-panel px-5 py-12 text-panel-foreground sm:px-8 sm:py-14 lg:px-10 lg:py-16">
-        <PageDecor align="right" tone="services" />
-        <div className="mx-auto max-w-7xl">
-          <div className="text-center">
-            <p className="text-base font-semibold text-accent-strong">
+      <section className="bg-surface-subtle px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
+        <div className="mx-auto max-w-6xl">
+          <div className="mx-auto max-w-2xl text-center">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent">
               {contactPage.topics.eyebrow}
             </p>
-            <h2 className="mt-3 text-4xl font-semibold leading-tight sm:text-5xl">
+            <h2 className="mt-3 text-3xl font-semibold leading-tight text-slate-950 sm:text-4xl">
               {contactPage.topics.title}
             </h2>
           </div>
-          <div className="mt-10 grid gap-4 md:grid-cols-3 text-white">
+
+          <div className="mt-10 grid gap-5 md:grid-cols-3">
             {serviceHighlights.map((service) => (
               <a
-                className="flex h-full flex-col rounded-lg border border-border-dark bg-paper p-6 text-paper-foreground shadow-card transition hover:-translate-y-1 hover:border-accent"
+                className="card-cluely flex h-full flex-col rounded-2xl p-6"
                 href={whatsappLink(service.title, language)}
                 key={service.title}
                 rel="noreferrer"
                 target="_blank"
               >
-                <p className="text-sm font-semibold text-accent-strong">
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">
                   {service.eyebrow}
                 </p>
-                <h3 className="mt-4 text-white text-2xl font-semibold leading-tight">
+                <h3 className="mt-3 text-xl font-semibold leading-snug text-slate-950">
                   {service.title}
                 </h3>
-                <p className="mt-4 text-white flex-1 text-sm leading-7 text-paper-muted">
+                <p className="mt-3 flex-1 text-sm leading-6 text-slate-600">
                   {service.summary}
                 </p>
-                <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-whatsapp">
-                  <WhatsAppIcon className="text-whatsapp size-5"/>
-                  {whatsapp.consultViaWhatsApp}
+                <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-accent">
+                  <WhatsAppIcon className="h-4 w-4 text-emerald-600" />
+                  <span>{whatsapp.consultViaWhatsApp}</span>
                 </span>
               </a>
             ))}
@@ -100,17 +106,17 @@ export function ContactContent() {
         </div>
       </section>
 
-      <section className="relative overflow-hidden px-5 py-12 sm:px-8 sm:py-14 lg:px-10 lg:py-16">
-        <PageDecor tone="faq" />
-        <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[0.9fr_1.1fr]">
+      <section className="border-t border-slate-200/80 bg-white px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
+        <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">
           <div>
-            <p className="text-base font-semibold text-accent">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent">
               {contactPage.route.eyebrow}
             </p>
-            <h2 className="mt-3 text-4xl font-semibold leading-tight sm:text-5xl">
+            <h2 className="mt-3 text-3xl font-semibold leading-tight text-slate-950 sm:text-4xl">
               {contactPage.route.title}
             </h2>
           </div>
+
           <div className="grid gap-4 sm:grid-cols-2">
             {contactPage.route.cards.map((card) => (
               <ContactCard
@@ -144,16 +150,18 @@ function ContactCard({
   title: string;
 }) {
   return (
-    <article className="flex h-full flex-col rounded-lg border border-border bg-card p-6">
-      <p className="text-2xl font-semibold">{title}</p>
-      <p className="mt-4 flex-1 text-sm leading-7 text-muted">{description}</p>
+    <article className="card-cluely flex h-full flex-col rounded-2xl bg-surface-subtle p-6">
+      <p className="text-xl font-semibold text-slate-950">{title}</p>
+      <p className="mt-3 flex-1 text-sm leading-6 text-slate-600">
+        {description}
+      </p>
       {href.startsWith("https://wa.me") ? (
-        <WhatsAppCta className="mt-6" href={href} tone="text">
+        <WhatsAppCta className="mt-5" href={href} tone="text">
           {action}
         </WhatsAppCta>
       ) : (
         <a
-          className="mt-6 inline-flex text-sm font-semibold text-accent"
+          className="mt-5 inline-flex text-sm font-semibold text-accent hover:text-accent-strong"
           href={href}
         >
           {action}

@@ -8,24 +8,23 @@ type WhatsAppCtaProps = AnchorHTMLAttributes<HTMLAnchorElement> & {
 export function WhatsAppCta({
   children,
   className = "",
-  tone = "solid",
+  tone = "primary",
   ...props
 }: WhatsAppCtaProps) {
   const toneClass = {
     solid:
       "bg-whatsapp !text-white hover:bg-whatsapp-strong hover:!text-white shadow-whatsapp [&_*]:!text-white",
     outline:
-      "border border-whatsapp !text-whatsapp hover:bg-whatsapp hover:!text-white",
-    text: "!text-whatsapp hover:!text-whatsapp-strong",
-    blue: "border border-accent !text-accent hover:bg-accent hover:!text-white",
-    primary:
-      "bg-accent !text-accent-foreground hover:bg-accent-strong hover:!text-white",
+      "border border-slate-200 bg-white !text-slate-800 hover:border-slate-300 hover:bg-slate-50 shadow-xs",
+    text: "!text-accent hover:!text-accent-strong",
+    blue: "border border-accent-border bg-accent-soft/60 !text-accent hover:bg-accent hover:!text-white hover:border-accent",
+    primary: "btn-primary-blue !text-white [&_*]:!text-white",
   }[tone];
 
   const shapeClass =
     tone === "text"
-      ? "inline-flex items-center gap-2 text-sm font-semibold"
-      : "inline-flex h-12 items-center justify-center gap-2 rounded-full px-6 text-sm font-semibold transition";
+      ? "inline-flex items-center gap-2 text-sm font-semibold transition"
+      : "inline-flex h-11 items-center justify-center gap-2 rounded-xl px-5 text-sm font-semibold transition";
 
   return (
     <a
@@ -34,14 +33,13 @@ export function WhatsAppCta({
       target="_blank"
       {...props}
     >
-
       {children}
     </a>
   );
 }
 
 export function WhatsAppIcon({
-  className = "h-4 w-4 shrink-0 text-white",
+  className = "h-4 w-4 shrink-0 text-current",
 }: {
   className?: string;
 }) {

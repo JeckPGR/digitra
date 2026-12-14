@@ -1,5 +1,6 @@
 "use client";
 
+import { Plus } from "lucide-react";
 import { useId, useState } from "react";
 
 type FaqItem = {
@@ -23,23 +24,29 @@ export function SmoothFaq({ items }: SmoothFaqProps) {
 
         return (
           <article
-            className="rounded-lg border border-border bg-card p-5"
+            className={`rounded-xl border transition-colors ${
+              isOpen
+                ? "border-accent-border bg-white shadow-xs"
+                : "border-slate-200 bg-white hover:border-slate-300"
+            }`}
             key={faq.question}
           >
             <button
               aria-controls={`${baseId}-${answerId}`}
               aria-expanded={isOpen}
-              className="flex w-full items-center justify-between gap-4 text-left font-semibold"
+              className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold text-slate-900 sm:px-6 sm:py-5 sm:text-base"
               onClick={() => setOpenIndex(isOpen ? -1 : index)}
               type="button"
             >
               <span>{faq.question}</span>
               <span
-                className={`grid h-8 w-8 shrink-0 place-items-center rounded-full border border-border text-accent! transition ${
-                  isOpen ? "rotate-45 bg-surface" : "bg-card"
+                className={`grid h-7 w-7 shrink-0 place-items-center rounded-lg border transition-all duration-200 ${
+                  isOpen
+                    ? "rotate-45 border-accent-border bg-accent-soft text-accent"
+                    : "border-slate-200 bg-surface-subtle text-slate-500"
                 }`}
               >
-                +
+                <Plus className="h-4 w-4" />
               </span>
             </button>
             <div
@@ -51,7 +58,7 @@ export function SmoothFaq({ items }: SmoothFaqProps) {
               id={`${baseId}-${answerId}`}
             >
               <div className="overflow-hidden">
-                <p className="pt-4 text-sm leading-7 text-muted">
+                <p className="px-5 pb-5 text-sm leading-7 text-slate-600 sm:px-6 sm:pb-6">
                   {faq.answer}
                 </p>
               </div>
